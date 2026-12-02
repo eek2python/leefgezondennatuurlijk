@@ -2660,5 +2660,82 @@
     "category": "keramische-koekenpannen",
     "product_key": "greenchef-prime-set-20-28cm",
     "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-le-creuset-essential-ceramic-28cm.jpg",
+    "slug": "hapjespan-le-creuset-essential-ceramic-28cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-le-creuset-essential-ceramic-28cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-berghoff-leo-phantom-28cm.jpg",
+    "slug": "hapjespan-berghoff-leo-phantom-28cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-berghoff-leo-phantom-28cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-kitchenaid-forged-hardened-28cm.jpg",
+    "slug": "hapjespan-kitchenaid-forged-hardened-28cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-kitchenaid-forged-hardened-28cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-bk-sublime-creme-28cm.jpg",
+    "slug": "hapjespan-bk-sublime-creme-28cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-bk-sublime-creme-28cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-bk-sublime-groen-28cm.jpg",
+    "slug": "hapjespan-bk-sublime-groen-28cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-bk-sublime-groen-28cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-bk-sublime-rose-28cm.jpg",
+    "slug": "hapjespan-bk-sublime-rose-28cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-bk-sublime-rose-28cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-tefal-experience-ceram-24cm.jpg",
+    "slug": "hapjespan-tefal-experience-ceram-24cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-tefal-experience-ceram-24cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-demeyere-alu-pro-5-ceraforce-24cm.jpg",
+    "slug": "hapjespan-demeyere-alu-pro-5-ceraforce-24cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-demeyere-alu-pro-5-ceraforce-24cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-greenpan-barcelona-evershine-24cm.jpg",
+    "slug": "hapjespan-greenpan-barcelona-evershine-24cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-greenpan-barcelona-evershine-24cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-greenpan-apex-24cm.jpg",
+    "slug": "hapjespan-greenpan-apex-24cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-greenpan-apex-24cm",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-beka-pro-induc-r-24cm.jpg",
+    "slug": "hapjespan-beka-pro-induc-r-24cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-beka-pro-induc-r-24cm",
+    "enabled": true
   }
 ]
