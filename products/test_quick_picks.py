@@ -128,11 +128,14 @@ class QuickPickPageTests(TestCase):
         self.assertNotContains(response, "Snel kiezen: onze aanbevelingen")
         self.assertContains(response, 'id="productlijst"')
 
-    def test_other_categories_keep_their_existing_recommendation_component(self):
+    def test_hapjespannen_share_the_compact_recommendation_component(self):
         response = self.client.get("/hapjespannen/")
         self.assertEqual(response.status_code, 200)
-        self.assertNotContains(response, 'id="snel-kiezen"')
-        self.assertNotContains(response, 'id="product-')
+        self.assertTemplateUsed(response, "partials/ceramic_quick_picks.html")
+        self.assertTemplateNotUsed(response, "partials/top_picks.html")
+        self.assertContains(response, 'id="snel-kiezen"')
+        html = response.content.decode()
+        self.assertLess(html.index('id="snel-kiezen"'), html.index('id="productlijst"'))
 
 
 class SnijplankenQuickPickTests(TestCase):
