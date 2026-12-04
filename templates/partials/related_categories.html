@@ -60,6 +60,13 @@
             <small>Krokant zonder veel vet</small>
         </a>
         {% endif %}
+        {% if current_category != 'gourmetsets' %}
+        <a href="{% url 'gourmetsets' %}" class="category-card">
+            <img src="{% static 'images/products/gourmetsets/bourgini-gourmette-raclette-pure.webp' %}" alt="Gourmetsets" loading="lazy" width="800" height="800">
+            <span>Gourmetsets</span>
+            <small>Samen bakken aan tafel</small>
+        </a>
+        {% endif %}
         {% if current_category != 'vershoudcontainers' %}
         <a href="{% url 'vershoudcontainers' %}" class="category-card">
             <img src="{% static 'images/thumbnails/vershoudbakje.webp' %}" alt="Glazen vershoudbakjes" loading="lazy" width="600" height="600">
