@@ -14,8 +14,10 @@ class RelatedCategoriesTests(SimpleTestCase):
                 )
                 self.assertIn(f'href="{reverse("gourmetsets")}"', html)
                 self.assertIn("<span>Gourmetsets</span>", html)
+                self.assertIn("images/thumbnails/gourmetsets.webp", html)
+                self.assertNotIn("images/products/gourmetsets/", html)
         self.assertIsNotNone(finders.find(
-            "images/products/gourmetsets/bourgini-gourmette-raclette-pure.webp"
+            "images/thumbnails/gourmetsets.webp"
         ))
 
     def test_gourmetsets_does_not_link_to_itself(self):
