@@ -47,14 +47,24 @@
             target.scrollIntoView({block: 'start'});
         }, 180);
     }
+    var offsetPending = false;
+    function scheduleOffset() {
+        if (!offsetPending) {
+            offsetPending = true;
+            requestAnimationFrame(function () {
+                offsetPending = false;
+                updateOffset();
+            });
+        }
+    }
     bars.forEach(function (bar) {
-        new MutationObserver(updateOffset).observe(bar, {attributes: true, attributeFilter: ['class']});
-        if ('ResizeObserver' in window) new ResizeObserver(updateOffset).observe(bar);
+        new MutationObserver(scheduleOffset).observe(bar, {attributes: true, attributeFilter: ['class']});
+        if ('ResizeObserver' in window) new ResizeObserver(scheduleOffset).observe(bar);
     });
     window.addEventListener('hashchange', revealHash);
     // Mobile browser chrome changes viewport height while scrolling. Recompute
     // filter offsets, but never treat a resize as a request to revisit the hash.
-    window.addEventListener('resize', updateOffset);
+    window.addEventListener('resize', scheduleOffset);
     window.addEventListener('load', function () {
         if (userNavigation === 0) revealHash();
     });
@@ -71,10 +81,18 @@
         wrapper.setAttribute('role', 'region');
         if (!wrapper.hasAttribute('aria-label')) wrapper.setAttribute('aria-label', 'Vergelijkingstabel');
         wrapper.setAttribute('aria-describedby', hint.id);
+        var hintPending = false;
         function updateHint() {
+            hintPending = false;
             hint.hidden = wrapper.scrollWidth <= wrapper.clientWidth + 1;
         }
-        if ('ResizeObserver' in window) new ResizeObserver(updateHint).observe(wrapper);
+        function scheduleHint() {
+            if (!hintPending) {
+                hintPending = true;
+                requestAnimationFrame(updateHint);
+            }
+        }
+        if ('ResizeObserver' in window) new ResizeObserver(scheduleHint).observe(wrapper);
         updateHint();
     });
 })();

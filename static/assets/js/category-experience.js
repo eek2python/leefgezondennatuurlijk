@@ -27,12 +27,20 @@
     document.querySelectorAll('[data-unified-comparison-scroll]').forEach(function (scroll) {
         var hint = scroll.previousElementSibling;
         if (!hint || !hint.classList.contains('unified-comparison-hint')) hint = null;
+        var hintPending = false;
         function updateScrollHint() {
+            hintPending = false;
             var overflow = scroll.scrollWidth > scroll.clientWidth + 1;
             if (hint) {
-                hint.hidden = !overflow;
+                if (hint.hidden !== !overflow) hint.hidden = !overflow;
                 if (overflow) scroll.setAttribute('aria-describedby', hint.id);
                 else scroll.removeAttribute('aria-describedby');
+            }
+        }
+        function scheduleScrollHint() {
+            if (!hintPending) {
+                hintPending = true;
+                requestAnimationFrame(updateScrollHint);
             }
         }
         scroll.addEventListener('keydown', function (event) {
@@ -41,8 +49,8 @@
             event.preventDefault();
             scroll.scrollLeft += event.key === 'ArrowRight' ? 96 : -96;
         });
-        if ('ResizeObserver' in window) new ResizeObserver(updateScrollHint).observe(scroll);
-        window.addEventListener('resize', updateScrollHint);
+        if ('ResizeObserver' in window) new ResizeObserver(scheduleScrollHint).observe(scroll);
+        window.addEventListener('resize', scheduleScrollHint);
         updateScrollHint();
     });
 })();

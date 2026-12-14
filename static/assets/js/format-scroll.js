@@ -71,9 +71,19 @@
             }
             update();
         }
+        var updatePending = false;
+        function scheduleUpdate() {
+            if (!updatePending) {
+                updatePending = true;
+                requestAnimationFrame(function () {
+                    updatePending = false;
+                    update();
+                });
+            }
+        }
         chips.addEventListener('scroll', update, {passive: true});
-        window.addEventListener('resize', function () { syncVisibility(); update(); revealSelected(); });
-        if ('ResizeObserver' in window) new ResizeObserver(update).observe(inner);
+        window.addEventListener('resize', function () { syncVisibility(); scheduleUpdate(); revealSelected(); });
+        if ('ResizeObserver' in window) new ResizeObserver(scheduleUpdate).observe(inner);
         new MutationObserver(function () {
             if (bar.classList.contains('is-visible')) {
                 update();

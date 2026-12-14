@@ -71,17 +71,18 @@
             filterBar.classList.toggle("is-stuck", stuck);
             updates.forEach(function (update) { update(changed); });
         }
-        window.addEventListener("scroll", function () {
+        function scheduleSync() {
             if (!pending) {
                 pending = true;
                 requestAnimationFrame(sync);
             }
-        }, {passive: true});
+        }
+        window.addEventListener("scroll", scheduleSync, {passive: true});
         window.addEventListener("resize", function () {
             sync();
             updates.forEach(function (update) { update(true); });
         });
-        if ("ResizeObserver" in window) new ResizeObserver(sync).observe(filterBar);
+        if ("ResizeObserver" in window) new ResizeObserver(scheduleSync).observe(filterBar);
         if (document.fonts) document.fonts.ready.then(sync);
         sync();
     }
