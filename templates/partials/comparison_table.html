@@ -1,0 +1,110 @@
+{% load product_formatting %}
+<section id="{{ section_id|default:'vergelijking' }}"{% if section_class %} class="{{ section_class }}"{% endif %} aria-labelledby="{{ heading_id|default:'comparison-title' }}">
+    {% if comparison_title %}
+    <h2 id="{{ heading_id|default:'comparison-title' }}">{{ comparison_title }}</h2>
+    {% endif %}
+    {% if comparison_intro %}
+    <p class="unified-comparison-note">{{ comparison_intro|safe }}</p>
+    {% endif %}
+    <p id="comparison-scroll-hint-{{ category_key|default:'tabel' }}" class="unified-comparison-hint" hidden>Veeg naar links of rechts om alle kenmerken te vergelijken.</p>
+    <div class="unified-comparison-scroll" tabindex="0" role="region" aria-label="{{ comparison_title|default:'Vergelijkingstabel' }}" data-unified-comparison-scroll>
+        <table class="alt product-table unified-comparison-table{% if table_modifier %} {{ table_modifier }}{% endif %}"{% if category_key %} data-comparison-category="{{ category_key }}"{% endif %} data-native-responsive-table="true">
+            <thead>
+                <tr>
+                    <th scope="col" class="col-product">Product</th>
+                    {% if comparison_columns %}
+                        {% for col in comparison_columns %}
+                        <th scope="col" class="{{ col.class|default:'col-spec' }}">{{ col.label }}</th>
+                        {% endfor %}
+                    {% else %}
+                        <th scope="col" class="col-features">Kenmerken</th>
+                    {% endif %}
+                    <th scope="col" class="col-price">Prijsniveau</th>
+                    <th scope="col" class="col-rating">Beoordeling</th>
+                    <th scope="col" class="col-action">Actie</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% if comparison_rows %}
+                    {% for row in comparison_rows %}
+                    <tr>
+                        <th scope="row" class="col-product">
+                            {% if link_product_name %}
+                            <a href="{% url 'product_detail' slug=row.product.slug %}" class="comparison-product-link"><strong class="comparison-product-name">{% if cut_paren %}{{ row.product.name|cut:" (" }}{% else %}{{ row.product.name }}{% endif %}</strong></a>
+                            {% else %}
+                            <strong class="comparison-product-name">{% if cut_paren %}{{ row.product.name|cut:" (" }}{% else %}{{ row.product.name }}{% endif %}</strong>
+                            {% endif %}
+                            {% if row.product.award %}
+                            <span class="product-badge {{ row.product.award_class }}">{{ row.product.award }}</span>
+                            {% endif %}
+                        </th>
+                        {% for col in comparison_columns %}
+                            {% if col.is_features %}
+                            <td class="{{ col.class|default:'col-features' }}">
+                                {% include "partials/comparison_features.html" with comparison_features=row.product.comparison_features features=row.product.features only %}
+                            </td>
+                            {% else %}
+                            <td class="{{ col.class|default:'col-spec' }}">{{ row|dict_value:col.key|default:"—" }}</td>
+                            {% endif %}
+                        {% endfor %}
+                        <td class="col-price">
+                            {% if row.price_range %}
+                            <span aria-label="Prijsniveau {{ row.price_range }}">{{ row.price_range }}</span>
+                            {% else %}
+                            {{ empty_price_label|default:"—" }}
+                            {% endif %}
+                        </td>
+                        <td class="col-rating">
+                            {% include "partials/comparison_rating.html" with rating=row.rating rating_class=row.rating_class rating_display=row.rating_display empty_label=empty_rating_label only %}
+                        </td>
+                        <td class="col-action">
+                            {% if row.resolved_link.url or row.availability_label %}
+                            {% include "includes/product_link.html" with resolved_link=row.resolved_link availability_label=row.availability_label link_product=row.product link_small=True link_compact=True %}
+                            {% elif fallback_coming_soon %}
+                            <span class="button small disabled" aria-disabled="true">Binnenkort beschikbaar</span>
+                            {% elif empty_action_note %}
+                            <span class="availability-note">{{ empty_action_note }}</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                {% else %}
+                    {% for product in products %}
+                    <tr>
+                        <th scope="row" class="col-product">
+                            {% if link_product_name %}
+                            <a href="{% url 'product_detail' slug=product.slug %}" class="comparison-product-link"><strong class="comparison-product-name">{% if cut_paren %}{{ product.name|cut:" (" }}{% else %}{{ product.name }}{% endif %}</strong></a>
+                            {% else %}
+                            <strong class="comparison-product-name">{% if cut_paren %}{{ product.name|cut:" (" }}{% else %}{{ product.name }}{% endif %}</strong>
+                            {% endif %}
+                            {% if product.award %}
+                            <span class="product-badge {{ product.award_class }}">{{ product.award }}</span>
+                            {% endif %}
+                        </th>
+                        <td class="col-features">
+                            {% include "partials/comparison_features.html" with comparison_features=product.comparison_features features=product.features only %}
+                        </td>
+                        <td class="col-price">
+                            {% if product.display_price_range %}
+                            <span aria-label="Prijsniveau {{ product.display_price_range }}">{{ product.display_price_range }}</span>
+                            {% else %}
+                            {{ empty_price_label|default:"—" }}
+                            {% endif %}
+                        </td>
+                        <td class="col-rating">
+                            {% include "partials/comparison_rating.html" with rating=product.rating rating_class=product.rating_class rating_display=product.rating_display empty_label=empty_rating_label only %}
+                        </td>
+                        <td class="col-action">
+                            {% if product.resolved_link.url or product.availability_label %}
+                            {% include "includes/product_link.html" with resolved_link=product.resolved_link availability_label=product.availability_label link_product=product link_small=True link_compact=True %}
+                            {% elif fallback_coming_soon %}
+                            <span class="button small disabled" aria-disabled="true">Binnenkort beschikbaar</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+</section>

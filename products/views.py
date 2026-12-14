@@ -17,7 +17,10 @@ from utils.product_helpers import (
 )
 from utils.usage_helpers import build_usage_display
 from utils.quick_picks import build_quick_picks
-from utils.airfryer_comparison import build_airfryer_comparison_rows
+from utils.airfryer_comparison import (
+    build_airfryer_comparison_rows,
+    get_airfryer_comparison_columns,
+)
 from utils.pricing import (
     get_price_range, get_regular_price, has_price_range_config,
 )
@@ -809,6 +812,7 @@ def airfryers(request, fmt=None):
 
     return render(request, "airfryers.html", {
         "products": products,
+        "comparison_columns": get_airfryer_comparison_columns(selected_format),
         "comparison_rows": build_airfryer_comparison_rows(products, selected_format),
         "is_dual_format": selected_format == "dual",
         "quick_picks": build_quick_picks(products),
@@ -1010,6 +1014,16 @@ def vershoudcontainers(request):
         type_content["itemlist_description"],
         products,
     )
+    comparison_columns = [
+        {"key": "features", "label": "Kenmerken", "class": "col-features", "is_features": True},
+        {"key": "capacity_display", "label": "Inhoud", "class": "col-capacity"},
+    ]
+    if is_set_type:
+        comparison_columns.append(
+            {"key": "total_display", "label": "Totale inhoud", "class": "col-capacity"}
+        )
+    comparison_columns.append({"key": "size_display", "label": "Formaat", "class": "col-spec"})
+
     breadcrumbs = [{"label": "Vershoudbakjes", "url": "/vershoudcontainers/"}]
     return render(request, "vershoudcontainers.html", {
         "products": products,
@@ -1025,6 +1039,7 @@ def vershoudcontainers(request):
         "type_intro": type_content.get("intro"),
         "comparison_title": type_content["comparison_title"],
         "show_total_column": is_set_type,
+        "comparison_columns": comparison_columns,
         "comparison_rows": comparison_rows,
         "available_size_filters": available_size_filters,
         "selected_size_filter": selected_size_filter,

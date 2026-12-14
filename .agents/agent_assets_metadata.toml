@@ -133,3 +133,87 @@ mtime_ms = 1797226698662
 storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/4bf3a4cd-9b8f-41a8-8f79-248519c483e3/6ef33cba-edb7-4ec4-8ddb-0872ff1bc72b"
 storage_version_token = "1797226719267246"
 content_type = "image/jpeg"
+
+[[outputs]]
+id = "M1dRohc0FsUW-9QlucbVg"
+uri = "file://generated-artifacts/unified-koekenpannen-390.jpg"
+type = "image"
+title = "Keramische koekenpannen – mobiel (390 px)"
+description = "Geüniformeerde vergelijkingstabel met vaste productkolom en scroll-instructie op mobiel."
+logical_id = "0b347d18-67ae-48a1-892b-a778a9a0c485"
+content_hash = "sha256:38dff4dc950069d7b874b79b0b783067f0731d6c81293f4e9e943055828a4e5f"
+size = 64726
+mtime_ms = 1797227320857
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/0b347d18-67ae-48a1-892b-a778a9a0c485/ccdd686d-09ed-4f78-aaa3-19684d9cb15a"
+storage_version_token = "1797227376404365"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "gAyBQH4d5AM4BnP9wU1SN"
+uri = "file://generated-artifacts/unified-koekenpannen-1440.jpg"
+type = "image"
+title = "Keramische koekenpannen – desktop (1440 px)"
+description = "Desktopweergave van de gedeelde vergelijkingstabel zonder scroll-instructie wanneer alle kolommen passen."
+logical_id = "a97bc503-d890-43b1-a493-bbdd0374494e"
+content_hash = "sha256:e58e010051764ba0f4657be5ccddb45580c5c4298e7fba8ded2843ef7af068d6"
+size = 148200
+mtime_ms = 1797227343092
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/a97bc503-d890-43b1-a493-bbdd0374494e/dbb8d12b-033b-4e49-8ffe-5fca2db4f92b"
+storage_version_token = "1797227376974597"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "waoCn1WLE3dbqh2noS7DF"
+uri = "file://generated-artifacts/unified-vershoud-390.jpg"
+type = "image"
+title = "Glazen vershoudbakjes (3-delig) – mobiel (390 px)"
+description = "Mobiele weergave met vaste productkolom en horizontaal scrollen voor kenmerken, inhoud en formaat."
+logical_id = "553a5304-4673-44d1-99c1-b8ff0f7bbccd"
+content_hash = "sha256:04021dadb8eb8fd7a0cdc459ca66e52aae56893c015b1c1ba50eb0fcc0cd2eae"
+size = 53668
+mtime_ms = 1797227324078
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/553a5304-4673-44d1-99c1-b8ff0f7bbccd/fcc83d51-918e-4a80-ba65-764bedd97ef8"
+storage_version_token = "1797227377530904"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "MdZ9fDfKCTjmzh6k9ZLH5"
+uri = "file://generated-artifacts/unified-vershoud-1440.jpg"
+type = "image"
+title = "Glazen vershoudbakjes (3-delig) – desktop (1440 px)"
+description = "Desktopweergave met Totale inhoud-kolom voor sets, uniforme beoordeling en compacte actieknoppen."
+logical_id = "fccfcb64-d44b-4733-ac18-eee4aa98f471"
+content_hash = "sha256:33fe307ee9f75193afbfce9b4a9851c562e3fcd1bc901231ab2ec294b3a20005"
+size = 108880
+mtime_ms = 1797227346519
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/fccfcb64-d44b-4733-ac18-eee4aa98f471/e85f340e-1392-44b2-a740-4be334870377"
+storage_version_token = "1797227378092242"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "k71PDbMK6G7NP3Ejn-eMG"
+uri = "file://generated-artifacts/unified-gourmetsets-390.jpg"
+type = "image"
+title = "Gourmetsets – mobiel (390 px)"
+description = "Mobiele weergave van de 11-koloms gourmetsets-vergelijking met vaste productkolom."
+logical_id = "cf32837f-5049-4d28-887a-378e6c88456f"
+content_hash = "sha256:d670a75f100bfbc78d5be5b71c32029c60676360286f09bbbdb13582c82d3d1c"
+size = 44074
+mtime_ms = 1797227325755
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/cf32837f-5049-4d28-887a-378e6c88456f/8d1d592d-d017-4c0f-963b-67cfd59cd98a"
+storage_version_token = "1797227378641581"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "TV1Fzb3Qgbp0alyMQD2tz"
+uri = "file://generated-artifacts/unified-gourmetsets-1440.jpg"
+type = "image"
+title = "Gourmetsets – desktop (1440 px)"
+description = "Desktopweergave met behoud van alle bestaande gourmetsetkolommen in de uniforme huisstijl."
+logical_id = "135490ee-87ed-48ea-8534-cf618c55f1cf"
+content_hash = "sha256:7ffc523923e7217ea993c242cbc6999232218ed08b231336110a6f59b5acd4e0"
+size = 114391
+mtime_ms = 1797227348303
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/135490ee-87ed-48ea-8534-cf618c55f1cf/528eda22-a573-4421-a23f-9562564591e5"
+storage_version_token = "1797227379241072"
+content_type = "image/jpeg"

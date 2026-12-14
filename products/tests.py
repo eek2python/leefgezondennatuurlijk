@@ -921,10 +921,18 @@ class EditorialRatingDisplayTests(TestCase):
         self.assertIn("Onze beoordeling:", html)
         self.assertRegex(html, r'class="rating-value">\s*\d,?\d?/5')
 
-    def test_comparison_table_shows_label(self):
-        for url in ("/vershoudcontainers/", "/airfryers/", "/snijplanken/"):
+    def test_comparison_table_uses_compact_rating_without_repeated_label(self):
+        import re as _re
+        for url in ("/vershoudcontainers/", "/airfryers/", "/snijplanken/", "/koekenpannen/"):
             html = self.client.get(url).content.decode()
-            self.assertIn("editorial-rating--compact", html, url)
+            table = _re.search(
+                r'<table\b[^>]*class="[^"]*unified-comparison-table[^"]*"[^>]*>(.*?)</table>',
+                html,
+                _re.S,
+            ).group(1)
+            self.assertIn("comparison-rating", table, url)
+            self.assertNotIn("Onze beoordeling:", table, url)
+            # Productkaarten buiten de tabel behouden hun eigen label.
             self.assertIn("Onze beoordeling:", html, url)
 
     def test_no_double_label(self):

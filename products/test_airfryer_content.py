@@ -178,7 +178,7 @@ class AirfryerContentTests(TestCase):
                 self.assertEqual(response.status_code, 200)
                 html = response.content.decode()
                 table = re.search(
-                    r'<table\b[^>]*class="[^"]*airfryer-comparison-table[^"]*"[^>]*>(.*?)</table>',
+                    r'<table\b[^>]*class="[^"]*unified-comparison-table[^"]*"[^>]*>(.*?)</table>',
                     html,
                     re.S,
                 ).group(1)

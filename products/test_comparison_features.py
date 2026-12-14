@@ -48,6 +48,10 @@ class ComparisonFeaturesTests(SimpleTestCase):
 
     def test_all_affected_templates_use_shared_features_only_cell(self):
         root = Path(__file__).resolve().parent.parent / "templates"
+        shared_table = (root / "partials/comparison_table.html").read_text()
+        self.assertIn('"partials/comparison_features.html"', shared_table)
+        self.assertIn("comparison_features=", shared_table)
+        self.assertNotIn("product.material", shared_table)
         names = (
             "koekenpannen.html", "hapjespannen.html", "wokpannen.html",
             "rvs-koekenpannen.html", "koolstofstaal-koekenpannen.html",
@@ -58,8 +62,7 @@ class ComparisonFeaturesTests(SimpleTestCase):
         for name in names:
             with self.subTest(template=name):
                 source = (root / name).read_text()
-                self.assertIn('"partials/comparison_features.html"', source)
-                self.assertIn("comparison_features=", source)
+                self.assertIn('"partials/comparison_table.html"', source)
                 self.assertNotIn("product.material", source)
 
 

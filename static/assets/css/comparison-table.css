@@ -1,125 +1,20 @@
-/* Only the mobile comparison changes; the original desktop table is untouched. */
-.compact-comparison-scroll {
-    max-width: 100%;
+/* Uniform, mobile-first comparison table styles shared across all product categories. */
+#main {
     min-width: 0;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    -webkit-overflow-scrolling: touch;
-    isolation: isolate;
-    margin: 0.6rem 0 1.5rem;
-    border: 1px solid #d8e2e4;
-    border-radius: 4px;
 }
-.compact-comparison-scroll:focus-visible {
-    outline: 3px solid #075e6b;
-    outline-offset: 3px;
-}
-.compact-comparison-hint {
-    margin: 0.5rem 0;
-    color: #59636a;
-    font-size: 0.8rem;
-}
-.compact-comparison-table {
-    table-layout: fixed;
-    width: 100%;
-    min-width: var(--comparison-min-width);
-    border-collapse: separate;
-    border-spacing: 0;
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.4;
-    color: #3d4449;
-}
-.compact-comparison-table caption {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-}
-.compact-comparison-table th,
-.compact-comparison-table td {
-    padding: 0.6rem 0.5rem;
-    border: 0;
-    border-bottom: 1px solid #d8e2e4;
-    vertical-align: top;
-    text-align: left;
-    overflow-wrap: break-word;
-    word-break: normal;
-}
-.compact-comparison-table thead th {
-    background: #eaf3f4;
-    font-weight: 600;
-    font-size: 12px;
-}
-.compact-comparison-table tbody th {
-    font-weight: 600;
-}
-.compact-comparison-table .compact-comparison-features {
-    margin: 0;
-    padding: 0 0 0 1em;
-    list-style: disc;
-}
-.compact-comparison-table .compact-comparison-features li {
-    padding: 0;
-    margin: 0 0 0.3em;
-}
-.compact-comparison-table .compact-comparison-features li:last-child {
-    margin-bottom: 0;
-}
-.compact-comparison-table tbody tr:nth-child(odd) > * {
-    background: #f5f8f8;
-}
-.compact-comparison-table tbody tr:nth-child(even) > * {
-    background: #fff;
-}
-.compact-comparison-table tr > :first-child {
-    position: sticky;
-    left: 0;
-    z-index: 1;
-    box-shadow: 2px 0 0 #d8e2e4;
-}
-.compact-comparison-table tbody tr:last-child > * { border-bottom: 0; }
-.compact-comparison-table .product-badge {
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-    margin: 0.35rem 0 0;
-    padding: 0.2em 0.35em;
-    font-size: 11px;
-    line-height: 1.4;
-    letter-spacing: 0.025em;
-    white-space: normal;
-}
-.compact-comparison-product {
-    display: inline-block;
-    min-height: 24px;
-    border: 0;
-    color: #075e6b;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
-@media (min-width: 737px) {
-    .compact-comparison-scroll,
-    .compact-comparison-hint { display: none; }
-}
-
-/* Structured mobile-first comparison table scoped to airfryer categories. */
-.airfryer-comparison-note {
+.unified-comparison-note {
     margin: 0 0 0.75rem;
     color: #4f595e;
     font-size: 0.94rem;
     line-height: 1.5;
 }
-.airfryer-comparison-hint {
+.unified-comparison-hint {
     margin: 0 0 0.5rem;
     color: #59636a;
     font-size: 0.82rem;
     line-height: 1.4;
 }
-.airfryer-comparison-scroll {
+.unified-comparison-scroll {
     max-width: 100%;
     min-width: 0;
     overflow-x: auto;
@@ -131,11 +26,11 @@
     border-radius: 6px;
     background: #ffffff;
 }
-.airfryer-comparison-scroll:focus-visible {
+.unified-comparison-scroll:focus-visible {
     outline: 3px solid #075e6b;
     outline-offset: 3px;
 }
-.airfryer-comparison-table {
+.unified-comparison-table {
     width: 100%;
     border-collapse: separate;
     border-spacing: 0;
@@ -144,8 +39,8 @@
     line-height: 1.42;
     color: #3d4449;
 }
-.airfryer-comparison-table th,
-.airfryer-comparison-table td {
+.unified-comparison-table th,
+.unified-comparison-table td {
     padding: 0.6rem 0.65rem;
     border: 0;
     border-bottom: 1px solid #dde6e8;
@@ -154,7 +49,7 @@
     overflow-wrap: break-word;
     word-break: normal;
 }
-.airfryer-comparison-table thead th {
+.unified-comparison-table thead th {
     background: #eaf3f4;
     color: #263136;
     font-weight: 600;
@@ -163,40 +58,49 @@
     white-space: nowrap;
     border-bottom: 2px solid #c9dbde;
 }
-.airfryer-comparison-table tbody tr:nth-child(odd) > th,
-.airfryer-comparison-table tbody tr:nth-child(odd) > td {
+.unified-comparison-table tbody tr:nth-child(odd) > th,
+.unified-comparison-table tbody tr:nth-child(odd) > td {
     background: #f7fafa;
 }
-.airfryer-comparison-table tbody tr:nth-child(even) > th,
-.airfryer-comparison-table tbody tr:nth-child(even) > td {
+.unified-comparison-table tbody tr:nth-child(even) > th,
+.unified-comparison-table tbody tr:nth-child(even) > td {
     background: #ffffff;
 }
-.airfryer-comparison-table tbody tr:last-child > th,
-.airfryer-comparison-table tbody tr:last-child > td {
+.unified-comparison-table tbody tr:last-child > th,
+.unified-comparison-table tbody tr:last-child > td {
     border-bottom: 0;
 }
-.airfryer-comparison-table tr > .airfryer-col-product {
+.unified-comparison-table tr > .col-product {
     position: sticky;
     left: 0;
     z-index: 2;
     width: 132px;
     min-width: 118px;
-    max-width: 140px;
+    max-width: 142px;
     border-right: 1px solid #d8e2e4;
     box-shadow: 2px 0 6px -2px rgba(7, 94, 107, 0.14);
 }
-.airfryer-comparison-table thead tr > .airfryer-col-product {
+.unified-comparison-table thead tr > .col-product {
     z-index: 3;
     white-space: normal;
 }
-.airfryer-product-name {
+.comparison-product-name {
     display: block;
     color: #263136;
     font-weight: 600;
     line-height: 1.32;
     white-space: normal;
 }
-.airfryer-comparison-table .airfryer-col-product .product-badge {
+.comparison-product-link {
+    border-bottom: 0;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    color: #075e6b;
+}
+.comparison-product-link .comparison-product-name {
+    color: inherit;
+}
+.unified-comparison-table .col-product .product-badge {
     display: inline-block;
     max-width: 100%;
     margin: 0.35rem 0 0;
@@ -205,62 +109,66 @@
     line-height: 1.3;
     white-space: normal;
 }
-.airfryer-comparison-table .airfryer-col-capacity {
+.unified-comparison-table .col-features {
+    min-width: 195px;
+    max-width: 340px;
+}
+.unified-comparison-table .col-capacity {
     min-width: 96px;
     white-space: nowrap;
 }
-.airfryer-comparison-table .airfryer-col-spec {
-    min-width: 155px;
+.unified-comparison-table .col-spec {
+    min-width: 150px;
     max-width: 220px;
 }
-.airfryer-comparison-table .airfryer-col-temp {
+.unified-comparison-table .col-temp {
     min-width: 120px;
     max-width: 185px;
 }
-.airfryer-comparison-table .airfryer-col-dishwasher {
+.unified-comparison-table .col-dishwasher {
     min-width: 165px;
     max-width: 235px;
 }
-.airfryer-comparison-table .airfryer-col-numeric {
+.unified-comparison-table .col-numeric {
     min-width: 82px;
     text-align: center;
     white-space: nowrap;
     font-variant-numeric: tabular-nums;
 }
-.airfryer-comparison-table .airfryer-col-price {
+.unified-comparison-table .col-price {
     min-width: 86px;
     text-align: center;
     white-space: nowrap;
     font-weight: 600;
     color: #263136;
 }
-.airfryer-comparison-table .airfryer-col-rating {
+.unified-comparison-table .col-rating {
     min-width: 108px;
     white-space: nowrap;
 }
-.airfryer-rating {
+.comparison-rating {
     display: inline-flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 0.15rem;
     line-height: 1.2;
 }
-.airfryer-rating .stars {
+.comparison-rating .stars {
     font-size: 0.85rem;
     line-height: 1;
 }
-.airfryer-rating .rating-value {
+.comparison-rating .rating-value {
     font-weight: 600;
     font-size: 0.82rem;
     color: #263136;
     font-variant-numeric: tabular-nums;
 }
-.airfryer-comparison-table .airfryer-col-action {
+.unified-comparison-table .col-action {
     min-width: 124px;
     white-space: nowrap;
     text-align: left;
 }
-.airfryer-comparison-table .airfryer-col-action .button.small {
+.unified-comparison-table .col-action .button.small {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -272,36 +180,36 @@
     letter-spacing: 0.02em;
     white-space: nowrap;
 }
-.airfryer-comparison-table .airfryer-col-action .button.small:focus-visible {
+.unified-comparison-table .col-action .button.small:focus-visible {
     outline: 3px solid #075e6b;
     outline-offset: 2px;
 }
 @media (max-width: 360px) {
-    .airfryer-comparison-table th,
-    .airfryer-comparison-table td {
+    .unified-comparison-table th,
+    .unified-comparison-table td {
         padding: 0.5rem 0.5rem;
         font-size: 0.8rem;
     }
-    .airfryer-comparison-table tr > .airfryer-col-product {
+    .unified-comparison-table tr > .col-product {
         width: 112px;
         min-width: 104px;
         max-width: 116px;
     }
 }
 @media (min-width: 768px) {
-    .airfryer-comparison-table {
+    .unified-comparison-table {
         font-size: 0.88rem;
     }
-    .airfryer-comparison-table th,
-    .airfryer-comparison-table td {
+    .unified-comparison-table th,
+    .unified-comparison-table td {
         padding: 0.75rem 0.8rem;
     }
-    .airfryer-comparison-table tr > .airfryer-col-product {
+    .unified-comparison-table tr > .col-product {
         width: 185px;
         min-width: 165px;
-        max-width: 210px;
+        max-width: 215px;
     }
-    .airfryer-rating {
+    .comparison-rating {
         flex-direction: row;
         align-items: center;
         gap: 0.35rem;

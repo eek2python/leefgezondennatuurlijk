@@ -58,61 +58,7 @@
                         </section>
 
                         <!-- Vergelijkingstabel -->
-                        <section id="vergelijking" aria-labelledby="comparison-title">
-                        <h2 id="comparison-title">{{ comparison_title }}</h2>
-                        {% if content.products_section.comparison_intro %}<p class="airfryer-comparison-note">{{ content.products_section.comparison_intro|safe }}</p>{% endif %}
-                        <p id="airfryer-scroll-hint" class="airfryer-comparison-hint" hidden>Veeg naar links of rechts om alle kenmerken te vergelijken.</p>
-                        <div class="airfryer-comparison-scroll" tabindex="0" role="region" aria-label="{{ comparison_title }}" data-airfryer-comparison-scroll>
-                        <table class="alt product-table airfryer-comparison-table{% if is_dual_format %} airfryer-comparison-table--dual{% endif %}" data-comparison-category="airfryers" data-native-responsive-table="true">
-                        <thead>
-                        <tr>
-                        <th scope="col" class="airfryer-col-product">Product</th>
-                        <th scope="col" class="airfryer-col-capacity">Inhoud</th>
-                        <th scope="col" class="airfryer-col-spec">Mand / schaal</th>
-                        <th scope="col" class="airfryer-col-spec">Crispplaat</th>
-                        <th scope="col" class="airfryer-col-temp">Temperatuur</th>
-                        <th scope="col" class="airfryer-col-numeric">Programma’s</th>
-                        {% if is_dual_format %}
-                        <th scope="col" class="airfryer-col-spec">Kookzone-indeling</th>
-                        <th scope="col" class="airfryer-col-spec">Zonefuncties</th>
-                        {% endif %}
-                        <th scope="col" class="airfryer-col-dishwasher">Vaatwasser</th>
-                        <th scope="col" class="airfryer-col-price">Prijsniveau</th>
-                        <th scope="col" class="airfryer-col-rating">Beoordeling</th>
-                        <th scope="col" class="airfryer-col-action">Actie</th>
-                        </tr>
-                        </thead>
-                        <tbody>
-                        {% for row in comparison_rows %}
-                        <tr>
-                        <th scope="row" class="airfryer-col-product">
-                        <strong class="airfryer-product-name">{{ row.product.name }}</strong>
-                        {% if row.product.award %}
-                        <span class="product-badge {{ row.product.award_class }}">{{ row.product.award }}</span>
-                        {% endif %}
-                        </th>
-                        <td class="airfryer-col-capacity">{{ row.capacity }}</td>
-                        <td class="airfryer-col-spec">{{ row.container }}</td>
-                        <td class="airfryer-col-spec">{{ row.crisp_plate }}</td>
-                        <td class="airfryer-col-temp">{{ row.temperature_range }}</td>
-                        <td class="airfryer-col-numeric">{{ row.program_count }}</td>
-                        {% if is_dual_format %}
-                        <td class="airfryer-col-spec">{{ row.zone_layout }}</td>
-                        <td class="airfryer-col-spec">{{ row.zone_functions }}</td>
-                        {% endif %}
-                        <td class="airfryer-col-dishwasher">{{ row.dishwasher_safe_parts }}</td>
-                        <td class="airfryer-col-price">{{ row.price_range }}</td>
-                        <td class="airfryer-col-rating">{% if row.product.rating %}<div class="airfryer-rating" aria-label="Beoordeling: {{ row.product.rating_display }} van 5">
-<span class="stars stars-{{ row.product.rating_class }}" aria-hidden="true"></span>
-<span class="rating-value">{{ row.product.rating_display }}/5</span>
-</div>{% else %}Niet vermeld{% endif %}</td>
-                        <td class="airfryer-col-action">{% include "includes/product_link.html" with resolved_link=row.product.resolved_link availability_label=row.product.availability_label link_product=row.product link_small=True link_compact=True %}</td>
-                        </tr>
-                        {% endfor %}
-                        </tbody>
-                        </table>
-                        </div>
-                        </section>
+                        {% include "partials/comparison_table.html" with comparison_title=comparison_title comparison_intro=content.products_section.comparison_intro comparison_columns=comparison_columns comparison_rows=comparison_rows category_key="airfryers" empty_rating_label="Niet vermeld" empty_price_label="Niet vermeld" %}
                         </div>
                 </section>
 

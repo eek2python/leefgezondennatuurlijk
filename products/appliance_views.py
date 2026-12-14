@@ -52,6 +52,34 @@ def gourmetsets(request):
         {"label": "Keukenapparatuur", "url": reverse("keukenapparatuur")},
         {"label": "Gourmetsets", "url": reverse("gourmetsets")},
     ]
+    comparison_columns = [
+        {"key": "capacity_persons", "label": "Personen", "class": "col-numeric"},
+        {"key": "number_of_pans", "label": "Pannetjes", "class": "col-numeric"},
+        {"key": "plate_type", "label": "Type plaat", "class": "col-spec"},
+        {"key": "power_display", "label": "Vermogen", "class": "col-numeric"},
+        {"key": "temperature_control", "label": "Temperatuurregeling", "class": "col-spec"},
+        {"key": "pfas_grill_plate", "label": "PFAS-vrij: bakplaat", "class": "col-spec"},
+        {"key": "pfas_pans", "label": "PFAS-vrij: pannetjes", "class": "col-spec"},
+    ]
+    comparison_rows = [
+        {
+            "product": p,
+            "capacity_persons": "—" if p.get("capacity_persons") is None else str(p["capacity_persons"]),
+            "number_of_pans": "—" if p.get("number_of_pans") is None else str(p["number_of_pans"]),
+            "plate_type": p.get("plate_type") or "—",
+            "power_display": f"{p['power_w']} W" if p.get("power_w") else "—",
+            "temperature_control": p.get("temperature_control") or "—",
+            "pfas_grill_plate": (p.get("pfas_claim") or {}).get("grill_plate") or "Niet vermeld",
+            "pfas_pans": (p.get("pfas_claim") or {}).get("pans") or "Niet vermeld",
+            "price_range": p.get("display_price_range") or "",
+            "rating": p.get("rating"),
+            "rating_class": p.get("rating_class"),
+            "rating_display": p.get("rating_display"),
+            "resolved_link": p.get("resolved_link"),
+            "availability_label": p.get("availability_label"),
+        }
+        for p in products
+    ]
     return render(request, "gourmetsets.html", {
         "meta": {
             "title": page_meta["meta_title"],
@@ -63,6 +91,8 @@ def gourmetsets(request):
         "social_image": absolute_site_url("/static/images/logo.jpg"),
         "hero_h1": page_meta["h1"],
         "products": products,
+        "comparison_columns": comparison_columns,
+        "comparison_rows": comparison_rows,
         "product_count": len(products),
         "content": content,
         "breadcrumbs": breadcrumbs,
