@@ -151,3 +151,128 @@ class AirfryerContentTests(TestCase):
                 self.assertContains(response, 'class="ceramic-quick-pick"', count=count)
                 if not count:
                     self.assertNotContains(response, 'id="snel-kiezen"')
+
+    def test_structured_comparison_table_columns_and_values_per_format(self):
+        from utils.airfryer_comparison import build_airfryer_comparison_rows
+
+        expected_headers = {
+            "compact": [
+                "Product", "Inhoud", "Mand / schaal", "Crispplaat",
+                "Temperatuur", "Programma’s", "Vaatwasser",
+                "Prijsniveau", "Beoordeling", "Actie",
+            ],
+            "xl": [
+                "Product", "Inhoud", "Mand / schaal", "Crispplaat",
+                "Temperatuur", "Programma’s", "Vaatwasser",
+                "Prijsniveau", "Beoordeling", "Actie",
+            ],
+            "dual": [
+                "Product", "Inhoud", "Mand / schaal", "Crispplaat",
+                "Temperatuur", "Programma’s", "Kookzone-indeling", "Zonefuncties",
+                "Vaatwasser", "Prijsniveau", "Beoordeling", "Actie",
+            ],
+        }
+        for fmt, path in self.FORMAT_PATHS.items():
+            with self.subTest(fmt=fmt):
+                response = self.client.get(path)
+                self.assertEqual(response.status_code, 200)
+                html = response.content.decode()
+                table = re.search(
+                    r'<table\b[^>]*class="[^"]*airfryer-comparison-table[^"]*"[^>]*>(.*?)</table>',
+                    html,
+                    re.S,
+                ).group(1)
+                headers = [
+                    re.sub(r"\s+", " ", h).strip()
+                    for h in re.findall(r'<th\s+scope="col"[^>]*>(.*?)</th>', table, re.S)
+                ]
+                self.assertEqual(headers, expected_headers[fmt])
+                self.assertNotIn("Kenmerken</th>", table)
+                self.assertNotIn("Onze beoordeling:", table)
+                self.assertIn(
+                    "Bij alle geselecteerde modellen is de PFAS-vrije status van de relevante voedselcontactonderdelen voldoende onderbouwd.",
+                    html,
+                )
+                rows = build_airfryer_comparison_rows(response.context["products"], fmt)
+                for row in rows:
+                    self.assertIn(str(escape(row["capacity"])), table)
+                    self.assertIn(str(escape(row["container"])), table)
+                    self.assertIn(str(escape(row["crisp_plate"])), table)
+                    self.assertIn(str(escape(row["dishwasher_safe_parts"])), table)
+                    self.assertIn(f'aria-label="Bekijk prijs van {escape(row["product"]["name"])}"', table)
+                    self.assertIn(">Bekijk prijs →</a>", table)
+                    # Concrete sale prices must never appear in the comparison table.
+                    price = row["product"].get("price")
+                    if price is not None:
+                        self.assertNotIn(f"€{price}", table)
+                # Product cards outside the table keep their full resolved CTA label.
+                outside_table = html.replace(table, "")
+                for row in rows:
+                    link = row["product"].get("resolved_link")
+                    if link and link.url:
+                        self.assertIn(f">{escape(link.label)}</a>", outside_table)
+
+    def test_missing_specs_and_dishwasher_none_vs_empty_list(self):
+        from utils.airfryer_comparison import build_airfryer_comparison_rows
+        from utils.variant_helpers import ProductLink
+
+        sample = [
+            {
+                "name": "Test Airfryer A",
+                "slug": "test-a",
+                "display_price_range": "€€",
+                "comparison": {
+                    "capacity": "",
+                    "container": None,
+                    "crisp_plate": "Keramisch",
+                    "temperature_range": "",
+                    "program_count": None,
+                    "zone_layout": None,
+                    "zone_functions": "",
+                    "dishwasher_safe_parts": None,
+                },
+                "resolved_link": ProductLink(
+                    url="https://example.com/official",
+                    link_type="official",
+                    label="Bekijk op officiële website →",
+                    rel="nofollow noopener",
+                    is_commercial=False,
+                ),
+            },
+            {
+                "name": "Test Airfryer B",
+                "slug": "test-b",
+                "display_price_range": "",
+                "comparison": {
+                    "capacity": "5 L",
+                    "container": "Glas",
+                    "crisp_plate": "Keramisch",
+                    "temperature_range": "60–200 °C",
+                    "program_count": 0,
+                    "zone_layout": "Twee manden",
+                    "zone_functions": "Niet van toepassing",
+                    "dishwasher_safe_parts": [],
+                },
+            },
+        ]
+        rows = build_airfryer_comparison_rows(sample, "dual")
+        self.assertEqual(rows[0]["capacity"], "Niet vermeld")
+        self.assertEqual(rows[0]["container"], "Niet vermeld")
+        self.assertEqual(rows[0]["program_count"], "Niet vermeld")
+        self.assertEqual(rows[0]["dishwasher_safe_parts"], "Niet vermeld")
+        self.assertEqual(rows[0]["zone_layout"], "Niet vermeld")
+        self.assertEqual(rows[1]["program_count"], "0")
+        self.assertEqual(rows[1]["dishwasher_safe_parts"], "Niet vaatwasserbestendig")
+        self.assertEqual(rows[1]["zone_functions"], "Niet van toepassing")
+        self.assertEqual(rows[1]["price_range"], "Niet vermeld")
+
+        from django.template.loader import render_to_string
+        official_html = render_to_string("includes/product_link.html", {
+            "resolved_link": sample[0]["resolved_link"],
+            "link_product": sample[0],
+            "link_small": True,
+            "link_compact": True,
+        })
+        self.assertIn(">Bekijk product →</a>", official_html)
+        self.assertIn('aria-label="Bekijk product van Test Airfryer A"', official_html)
+        self.assertNotIn("sponsored", official_html)

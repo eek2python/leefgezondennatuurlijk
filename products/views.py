@@ -17,6 +17,7 @@ from utils.product_helpers import (
 )
 from utils.usage_helpers import build_usage_display
 from utils.quick_picks import build_quick_picks
+from utils.airfryer_comparison import build_airfryer_comparison_rows
 from utils.pricing import (
     get_price_range, get_regular_price, has_price_range_config,
 )
@@ -808,6 +809,8 @@ def airfryers(request, fmt=None):
 
     return render(request, "airfryers.html", {
         "products": products,
+        "comparison_rows": build_airfryer_comparison_rows(products, selected_format),
+        "is_dual_format": selected_format == "dual",
         "quick_picks": build_quick_picks(products),
         "in_het_kort": _build_in_het_kort(products, content),
         "product_count": product_count,

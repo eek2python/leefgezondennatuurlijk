@@ -235,6 +235,10 @@ CONTENT = {
             "Bij dual-zoneairfryers vergelijken we ook de zonefuncties."
         ),
         "comparison_title": "Vergelijkingstabel – PFAS-vrije airfryers ({selected_format})",
+        "comparison_intro": (
+            "Bij alle geselecteerde modellen is de PFAS-vrije status van de "
+            "relevante voedselcontactonderdelen voldoende onderbouwd."
+        ),
     },
 
     "price_guide": {

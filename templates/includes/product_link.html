@@ -9,6 +9,7 @@ Context:
                         wanneer er geen link is (optioneel)
   link_product        — het product (voor slug/naam in aria-label, optioneel)
   link_small          — truthy voor de kleine knopvariant (optioneel)
+  link_compact        — truthy voor compacte tabelknop ("Bekijk prijs →" / "Bekijk product →")
 
 Regels:
   - affiliate/retailer: primaire knop, rel uit de resolver (alleen affiliate
@@ -19,6 +20,17 @@ Regels:
   - geen URL en geen label: niets (geen lege knop, geen href="" of href="#").
 {% endcomment %}
 {% if resolved_link and resolved_link.url %}
+{% if link_compact %}
+<a
+    href="{{ resolved_link.url }}"
+    class="button{% if resolved_link.link_type != 'official' %} primary{% endif %}{% if link_small %} small{% endif %}"
+    target="_blank"
+    rel="{{ resolved_link.rel }}"
+    data-link-type="{{ resolved_link.link_type }}"
+    {% if link_product.slug %}data-product-slug="{{ link_product.slug }}"{% endif %}
+    {% if link_product.name %}aria-label="{% if resolved_link.link_type == 'official' %}Bekijk product{% else %}Bekijk prijs{% endif %} van {{ link_product.name }}"{% endif %}
+>{% if resolved_link.link_type == 'official' %}Bekijk product →{% else %}Bekijk prijs →{% endif %}</a>
+{% else %}
 <a
     href="{{ resolved_link.url }}"
     class="button{% if resolved_link.link_type != 'official' %} primary{% endif %}{% if link_small %} small{% endif %}"
@@ -28,6 +40,7 @@ Regels:
     {% if link_product.slug %}data-product-slug="{{ link_product.slug }}"{% endif %}
     {% if link_product.name %}aria-label="{{ resolved_link.label|cut:" →" }} van {{ link_product.name }}"{% endif %}
 >{{ resolved_link.label }}</a>
+{% endif %}
 {% elif availability_label %}
 <span class="availability-note">{{ availability_label }}</span>
 {% endif %}

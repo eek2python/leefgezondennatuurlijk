@@ -51,7 +51,7 @@ class ComparisonFeaturesTests(SimpleTestCase):
         names = (
             "koekenpannen.html", "hapjespannen.html", "wokpannen.html",
             "rvs-koekenpannen.html", "koolstofstaal-koekenpannen.html",
-            "gietijzeren-koekenpannen.html", "airfryers.html",
+            "gietijzeren-koekenpannen.html",
             "snijplanken.html", "vershoudcontainers.html",
             "partials/pan_set_comparison.html",
         )
@@ -69,7 +69,6 @@ class ComparisonPageTests(TestCase):
             "/koekenpannen/", "/hapjespannen/", "/wokpannen/",
             "/rvs-koekenpannen/", "/koolstofstalen-koekenpannen/",
             "/gietijzeren-koekenpannen/", "/snijplanken/",
-            "/airfryers/", "/airfryers/xl/", "/airfryers/dual/",
             "/vershoudcontainers/", "/vershoudcontainers/?uitvoering=3-delig",
             "/pannensets/koekenpannensets/", "/kookpannensets/",
             "/complete-pannensets/", "/bak-braadsets/",

@@ -91,3 +91,45 @@ mtime_ms = 1793984662788
 storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/1232868b-b4e7-40a1-86c2-22aaa70bb05e/82757bd4-0077-481f-b424-3750aa217037"
 storage_version_token = "1793984711156030"
 content_type = "text/html"
+
+[[outputs]]
+id = "LfMRCtAm0GffeLKv0lIL3"
+uri = "file://generated-artifacts/airfryer-table-390-airfryers.jpg"
+type = "image"
+title = "Airfryer vergelijkingstabel – mobiel (390 px)"
+description = "Gestructureerde vergelijkingstabel voor compacte airfryers met vaste productkolom en scrollinstructie op mobiel."
+logical_id = "a509e2ec-9ad7-454e-ae7b-e32c866fb88b"
+content_hash = "sha256:f604825ef5f5b24d0555992fb237cf52f8cc2c76e1ce449f83957ef4b1b6fbb4"
+size = 53213
+mtime_ms = 1797226656114
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/a509e2ec-9ad7-454e-ae7b-e32c866fb88b/c97ea3a2-2dd3-480f-b1ff-3af5a838dd6e"
+storage_version_token = "1797226718060335"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "gqmXfA69y9zG5vb29uCvg"
+uri = "file://generated-artifacts/airfryer-table-mobile-scrolled.jpg"
+type = "image"
+title = "Airfryer vergelijkingstabel – mobiel gescrold (390 px)"
+description = "Rechterkolommen met compacte beoordeling en Bekijk prijs-knoppen terwijl de productkolom vast blijft staan."
+logical_id = "03b750b2-b6e6-400c-9b01-8750dbcbcb9c"
+content_hash = "sha256:c3c76ff8b95de55eb8f397e3ac97f7d08864246850704ae400faca7298a177f3"
+size = 55528
+mtime_ms = 1797226697463
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/03b750b2-b6e6-400c-9b01-8750dbcbcb9c/b077c281-1939-4ed0-a774-55be36fb2881"
+storage_version_token = "1797226718676744"
+content_type = "image/jpeg"
+
+[[outputs]]
+id = "FqLPI1dd0Inj23ZHPiKfv"
+uri = "file://generated-artifacts/airfryer-table-desktop-scrolled.jpg"
+type = "image"
+title = "Airfryer vergelijkingstabel – desktop (1440 px)"
+description = "Desktopweergave van de nieuwe gestructureerde vergelijkingstabel met prijsniveau, sterrenscore en compacte actieknoppen."
+logical_id = "4bf3a4cd-9b8f-41a8-8f79-248519c483e3"
+content_hash = "sha256:5aff2d93216d0dc5e30b957af68d55378fc88694c3c71278bfbdfb0175cd2879"
+size = 132549
+mtime_ms = 1797226698662
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:4edb9d22-631e-4db5-a4cb-7648e6b34c12/4bf3a4cd-9b8f-41a8-8f79-248519c483e3/6ef33cba-edb7-4ec4-8ddb-0872ff1bc72b"
+storage_version_token = "1797226719267246"
+content_type = "image/jpeg"

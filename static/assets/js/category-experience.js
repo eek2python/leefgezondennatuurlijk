@@ -209,4 +209,26 @@
     }
     revealHelpTarget();
     window.addEventListener('hashchange', revealHelpTarget);
+
+    document.querySelectorAll('[data-airfryer-comparison-scroll]').forEach(function (scroll) {
+        var hint = scroll.previousElementSibling;
+        if (!hint || !hint.classList.contains('airfryer-comparison-hint')) hint = null;
+        function updateScrollHint() {
+            var overflow = scroll.scrollWidth > scroll.clientWidth + 1;
+            if (hint) {
+                hint.hidden = !overflow;
+                if (overflow) scroll.setAttribute('aria-describedby', hint.id);
+                else scroll.removeAttribute('aria-describedby');
+            }
+        }
+        scroll.addEventListener('keydown', function (event) {
+            if (event.target !== scroll || (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft')) return;
+            if (scroll.scrollWidth <= scroll.clientWidth) return;
+            event.preventDefault();
+            scroll.scrollLeft += event.key === 'ArrowRight' ? 96 : -96;
+        });
+        if ('ResizeObserver' in window) new ResizeObserver(updateScrollHint).observe(scroll);
+        window.addEventListener('resize', updateScrollHint);
+        updateScrollHint();
+    });
 })();
