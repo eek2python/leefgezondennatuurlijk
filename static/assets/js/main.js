@@ -74,23 +74,26 @@
 $sidebar_inner = $sidebar.children('.inner'),
 navigationState = window.navigationState;
 
-function restorePannen(desktop) {
-var open = desktop && navigationState && navigationState.get('pannen');
-$('#menu button[aria-controls="menu-pannen"]')
+function restoreSubmenus(desktop) {
+['pannen', 'keukenapparatuur'].forEach(function(key) {
+var open = desktop && navigationState && navigationState.get(key);
+$('#menu button[aria-controls="menu-' + key + '"]')
 .toggleClass('active', !!open).attr('aria-expanded', String(!!open))
 .next('ul').prop('inert', !open);
+});
 }
 
 		// Inactive by default on <= large.
 			breakpoints.on('<=large', function() {
 				$sidebar.addClass('inactive');
-restorePannen(false);
+restoreSubmenus(false);
 if ($toggle) syncSidebar();
 			});
 
 			breakpoints.on('>large', function() {
 $sidebar.toggleClass('inactive', !!navigationState && !navigationState.get('sidebar'));
-restorePannen(true);
+restoreSubmenus(true);
+if (navigationState) $sidebar_inner[0].scrollTop = navigationState.getScroll();
 if ($toggle) syncSidebar();
 			});
 
@@ -217,76 +220,16 @@ setSidebar(false, false);
 
 				});
 
-		// Scroll lock.
-		// Note: If you do anything to change the height of the sidebar's content, be sure to
-		// trigger 'resize.sidebar-lock' on $window so stuff doesn't get out of sync.
-
-			$window.on('load.sidebar-lock', function() {
-
-				var sh, wh, st;
-
-				// Reset scroll position to 0 if it's 1.
-					if ($window.scrollTop() == 1)
-						$window.scrollTop(0);
-
-				$window
-					.on('scroll.sidebar-lock', function() {
-
-						var x, y;
-
-						// <=large? Bail.
-							if (breakpoints.active('<=large')) {
-
-								$sidebar_inner
-									.data('locked', 0)
-									.css('position', '')
-									.css('top', '');
-
-								return;
-
-							}
-
-						// Calculate positions.
-							x = Math.max(sh - wh, 0);
-							y = Math.max(0, $window.scrollTop() - x);
-
-						// Lock/unlock.
-							if ($sidebar_inner.data('locked') == 1) {
-
-								if (y <= 0)
-									$sidebar_inner
-										.data('locked', 0)
-										.css('position', '')
-										.css('top', '');
-								else
-									$sidebar_inner
-										.css('top', -1 * x);
-
-							}
-							else {
-
-								if (y > 0)
-									$sidebar_inner
-										.data('locked', 1)
-										.css('position', 'fixed')
-										.css('top', -1 * x);
-
-							}
-
-					})
-					.on('resize.sidebar-lock', function() {
-
-						// Calculate heights.
-							wh = $window.height();
-							sh = $sidebar_inner.outerHeight() + 30;
-
-						// Trigger scroll.
-							$window.trigger('scroll.sidebar-lock');
-
-					})
-					.trigger('resize.sidebar-lock');
-
-				});
+		// Preserve desktop sidebar scroll position across page navigations.
+		// Desktop stickiness is handled natively in CSS (position: sticky).
+		$sidebar_inner.on('scroll', function() {
+			if (breakpoints.active('>large') && navigationState)
+				navigationState.setScroll(this.scrollTop);
+		});
+		$sidebar.on('click', 'a', function() {
+			if (breakpoints.active('>large') && navigationState)
+				navigationState.setScroll($sidebar_inner[0].scrollTop);
+		});
 
 	// Menu.
 		var $menu = $('#menu'),
@@ -306,11 +249,10 @@ setSidebar(false, false);
 $menu_openers.not($this).removeClass('active').attr('aria-expanded', 'false').next('ul').prop('inert', true);
 						$this.toggleClass('active');
 $this.attr('aria-expanded', String($this.hasClass('active'))).next('ul').prop('inert', !$this.hasClass('active'));
-if (breakpoints.active('>large') && navigationState)
+if (breakpoints.active('>large') && navigationState) {
 navigationState.set('pannen', $menu.find('[aria-controls="menu-pannen"]').hasClass('active'));
-
-					// Trigger resize (sidebar lock).
-						$window.triggerHandler('resize.sidebar-lock');
+navigationState.set('keukenapparatuur', $menu.find('[aria-controls="menu-keukenapparatuur"]').hasClass('active'));
+}
 
 				});
 

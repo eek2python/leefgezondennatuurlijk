@@ -5586,12 +5586,37 @@ a:hover {
 #menu #menu-pannen > .pan-set-item > a {
         padding-top: calc(0.625em + 0.125em);
 }
+/* Keep the desktop sidebar visually fixed across same-origin page navigations. */
+@view-transition {
+        navigation: auto;
+}
 /* Match saved desktop state before main.js runs; mobile stays an overlay. */
 @media screen and (min-width: 1281px) {
+        html { scrollbar-gutter: stable; }
+        #sidebar { view-transition-name: site-sidebar; }
         html[data-nav-sidebar="false"] #sidebar { margin-left: -26em; }
         html[data-nav-sidebar="true"] #sidebar { margin-left: 0; }
         html[data-nav-pannen="true"] #menu #menu-pannen { display: block; }
         html[data-nav-pannen="false"] #menu #menu-pannen { display: none; }
+        html[data-nav-pannen="true"] #menu button[aria-controls="menu-pannen"]::after { transform: rotate(180deg); }
+        html[data-nav-keukenapparatuur="true"] #menu #menu-keukenapparatuur { display: block; }
+        html[data-nav-keukenapparatuur="false"] #menu #menu-keukenapparatuur { display: none; }
+        html[data-nav-keukenapparatuur="true"] #menu button[aria-controls="menu-keukenapparatuur"]::after { transform: rotate(180deg); }
+}
+::view-transition-old(site-sidebar),
+::view-transition-new(site-sidebar) {
+        animation: none;
+        mix-blend-mode: normal;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+        animation-duration: 0.12s;
+}
+@media (prefers-reduced-motion: reduce) {
+        ::view-transition-old(root),
+        ::view-transition-new(root) {
+                animation: none;
+        }
 }
 @media screen and (min-width: 1281px) and (max-width: 1680px) {
         html[data-nav-sidebar="false"] #sidebar { margin-left: -24em; }
