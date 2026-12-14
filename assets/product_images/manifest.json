@@ -2737,5 +2737,96 @@
     "category": "hapjespannen",
     "product_key": "hapjespan-beka-pro-induc-r-24cm",
     "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-bosch-serie-2-maf24ab0-4l.webp",
+    "slug": "airfryer-bosch-serie-2-maf24ab0-4l-zwart",
+    "category": "airfryers",
+    "product_key": "airfryer-bosch-serie-2-maf24ab0-4l-zwart",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-bosch-serie-2-maf24ab0-4l-darkcream.webp",
+    "slug": "airfryer-bosch-serie-2-maf24ab0-4l-darkcream",
+    "category": "airfryers",
+    "product_key": "airfryer-bosch-serie-2-maf24ab0-4l-darkcream",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-bosch-serie-2-maf24ab0-4l-dieprood.webp",
+    "slug": "airfryer-bosch-serie-2-maf24ab0-4l-dieprood",
+    "category": "airfryers",
+    "product_key": "airfryer-bosch-serie-2-maf24ab0-4l-dieprood",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-ninja-dz400eu-9-5l.jpg",
+    "slug": "airfryer-ninja-dz400eu-9-5l",
+    "category": "airfryers",
+    "product_key": "airfryer-ninja-dz400eu-9-5l",
+    "enabled": true
+  },
+  {
+    "source": "hapjespannen/hapjespan-gsw-titanium-granit-advanced-24cm.jpg",
+    "slug": "hapjespan-gsw-titanium-granit-advanced-24cm",
+    "category": "hapjespannen",
+    "product_key": "hapjespan-gsw-titanium-granit-advanced-24cm",
+    "enabled": true
+  },
+  {
+    "source": "koolstofstalen-koekenpannen/blackwell-carbon-steel-28cm.webp",
+    "slug": "blackwell-carbon-steel-28cm",
+    "category": "koolstofstalen-koekenpannen",
+    "product_key": "blackwell-carbon-steel-28cm",
+    "enabled": true
+  },
+  {
+    "source": "koolstofstalen-koekenpannen/hendi-traditioneel-28cm.webp",
+    "slug": "hendi-traditioneel-28cm",
+    "category": "koolstofstalen-koekenpannen",
+    "product_key": "hendi-traditioneel-28cm",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-seeger-clearfry-glass-4-5l-beige.jpg",
+    "slug": "airfryer-seeger-clearfry-glass-4-5l-beige",
+    "category": "airfryers",
+    "product_key": "airfryer-seeger-clearfry-glass-4-5l-beige",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-russell-hobbs-satisfry-27610-56-4-3l.webp",
+    "slug": "airfryer-russell-hobbs-satisfry-27610-56-4-3l",
+    "category": "airfryers",
+    "product_key": "airfryer-russell-hobbs-satisfry-27610-56-4-3l",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-russell-hobbs-satisfry-27620-56-5-5l.jpg",
+    "slug": "airfryer-russell-hobbs-satisfry-27620-56-5-5l",
+    "category": "airfryers",
+    "product_key": "airfryer-russell-hobbs-satisfry-27620-56-5-5l",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-russell-hobbs-satisfry-27630-56-8-3l.jpg",
+    "slug": "airfryer-russell-hobbs-satisfry-27630-56-8-3l",
+    "category": "airfryers",
+    "product_key": "airfryer-russell-hobbs-satisfry-27630-56-8-3l",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-russell-hobbs-satisfry-dual-27680-56-9l.jpg",
+    "slug": "airfryer-russell-hobbs-satisfry-dual-27680-56-9l",
+    "category": "airfryers",
+    "product_key": "airfryer-russell-hobbs-satisfry-dual-27680-56-9l5",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-cosori-iconic-single-6-2l.jpg",
+    "slug": "airfryer-cosori-iconic-single-6-2l",
+    "category": "airfryers",
+    "product_key": "7airfryer-cosori-iconic-single-6-2l",
+    "enabled": true
   }
 ]

@@ -1,96 +1,56 @@
 PRODUCTS = {
-    "inventum_gf500hld_5l": {
-        "slug": "inventum-gf500hld-5l",
-        "name": "Inventum GF500HLD Airfryer – 5 L",
-        "brand": "Inventum",
-        "material": (
-            "Binnenpan en frituurmand met PFAS-vrije antiaanbaklaag"
-        ),
-        "features": [
-            "5 liter",
-            "1700 watt",
-            "8 automatische programma’s",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Vaatwasserbestendige pan en frituurmand",
-            "Inclusief grillrooster en vier spiesen",
-        ],
-        "image": (
-            "airfryer-inventum-gf500hld-5l-pfasvrij-keramisch.webp"
-        ),
-        "image_path": "images/products/airfryers",
-        "description": (
-            "Airfryer van 5 liter met PFAS-vrije antiaanbaklaag, "
-            "acht automatische programma’s en een vermogen van 1700 watt."
-        ),
-        "pros": [
-            "Acht automatische programma’s en handmatige instellingen",
-            "Pan en frituurmand zijn vaatwasserbestendig",
-            "Inclusief grillrooster en vier spiesen",
-        ],
-        "cons": [
-            "Geen warmhoudfunctie",
-            "Keramische samenstelling van de antiaanbaklaag niet bevestigd",
-        ],
-        "rating": 4.5,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 79.00,
-        "price_last_checked": "2026-09-06",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Finventum-gf500hld-airfryer-heteluchtfriteuse-beste-koop-november-2022-inhoud-5-liter-zwart-rvs%2F9200000114032192%2F&name=Inventum%20Airfryer%20GF500HLD%20-%20Heteluchtfriteuse%20-%205%20liter%20-%20PFAS%20vrij",
-        "retailer_url": "https://www.bol.com/nl/nl/p/inventum-gf500hld-airfryer-heteluchtfriteuse-beste-koop-november-2022-inhoud-5-liter-zwart-rvs/9200000114032192/",
-        "official_url": (
-            "https://www.inventum.eu/kleine-keukenapparaten/"
-            "airfryers/gf500hld/"
-        ),
-        "availability_label": "",
-        "price_range": "€€",
-        "verdict": (
-            "Onze beste keuze door de acht programma’s, complete "
-            "accessoires en vaatwasserbestendige onderdelen."
-        ),
-        "award": "🏆 Beste keuze",
-    },
-    
-    "bourgini_slimfit_xl_5l": {
-        "slug": "bourgini-slimfit-pure-xl-5l",
-        "name": "Bourgini Slimfit Airfryer Pure XL – 5 L",
-        "brand": "Bourgini",
-        "material": (
-            "Kooklade met PFAS-vrije keramische antiaanbaklaag"
-        ),
-        "features": [
-            "5 liter",
-            "1500 watt",
-            "4 snelkeuzeprogramma’s",
-            "Digitaal touchscreen",
-            "Timer tot 60 minuten",
-            "Vaatwasserbestendige kooklade; handwas aanbevolen",
-            "Smal ontwerp van circa 23 cm breed",
-        ],
-        "image": ("airfryer-bourgini-slimfit-5l-pfasvrij-keramisch.webp"
-        ),
-        "image_path": "images/products/airfryers",
-        "description": (
-            "Smalle airfryer van 5 liter met PFAS-vrije keramische "
-            "antiaanbaklaag, touchscreen en vier snelkeuzeprogramma’s."
-        ),
-        "pros": [
-            "Smal ontwerp neemt relatief weinig aanrechtruimte in",
-            "Losse pan en rek zijn als reserveonderdeel verkrijgbaar",
-        ],
-        "cons": [
-            "Slechts vier snelkeuzeprogramma’s",
-            "Handwas aanbevolen voor de keramische antiaanbaklaag",
-        ],
-        "rating": 4.1,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 64.95,
-        "price_last_checked": "2026-09-14",
-        "currency": "EUR",
-        "availability": "InStock",
+    # COMPACT (< 6 L) PFAS-VRIJE AIRFRYERS
+
+        "bourgini_slimfit_xl_5l": {
+            "slug": "bourgini-slimfit-pure-xl-5l",
+            "name": "Bourgini Slimfit Airfryer Pure XL – 5 L",
+            "brand": "Bourgini",
+            "material": "Kooklade en uitneembaar bakrooster met PFAS-vrije keramische antiaanbaklaag.",
+            "features": [
+                "5 liter",
+                "Enkele kooklade met uitneembaar bakrooster",
+                "Kooklade en bakrooster met PFAS-vrije keramische antiaanbaklaag",
+                "1500 watt",
+                "Vier temperatuurstanden: 80, 160, 180 en 200 °C",
+                "Timer tot 60 minuten",
+                "4 automatische programma’s en handmatige instellingen",
+                "Digitaal aanraakscherm",
+                "Kooklade en bakrooster vaatwasserbestendig; handwas van de lade aanbevolen",
+                "Afmetingen (b × d × h): 23 × 40 × 28 cm",
+            ],
+            "comparison": {
+                "capacity": "5 L",
+                "container": "PFAS-vrije keramische antiaanbaklaag",
+                "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+                "power_w": 1500,
+                "temperature_range": "80, 160, 180 of 200 °C",
+                "program_count": 4,
+                "zone_layout": "",
+                "zone_functions": "",
+                "dimensions": "23 × 40 × 28 cm",
+                "dishwasher_safe_parts": [
+                    "Kooklade (handwas aanbevolen)",
+                    "Bakrooster",
+                ],
+                "spare_parts": "Kooklade en bakrooster verkrijgbaar",
+            },
+            "image": "airfryer-bourgini-slimfit-5l-pfasvrij-keramisch.webp",
+            "image_path": "images/products/airfryers",
+            "description": "Airfryer met een smalle behuizing, uitneembare kooklade en afzonderlijk bakrooster. Beide bereidingsonderdelen hebben een keramische antiaanbaklaag.",
+            "pros": [
+                "Smal ontwerp voor een airfryer met een inhoud van 5 liter",
+                "Kooklade en bakrooster afzonderlijk verkrijgbaar als reserveonderdeel",
+            ],
+            "cons": [
+                "Temperatuur beperkt tot vier vaste standen",
+            ],
+            "rating": 4.0,
+            "rating_count": None,
+            "rating_source": "editorial",
+            "price": 74.99,
+            "price_last_checked": "2026-12-04",
+            "currency": "EUR",
+            "availability": "InStock",
         "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbourgini-slimfit-airfryer-xl-hetelucht-friteuse-5-liter-1500w%2F9300000163583334%2F&name=Bourgini%20Slimfit%20Airfryer%20Pure%20XL%20-%20Heteluchtfriteuse%20-%205%20liter%20-%20PFAS%20vrij",
         "retailer_url": (
             "https://www.bol.com/nl/nl/p/"
@@ -102,162 +62,105 @@ PRODUCTS = {
         ),
         "availability_label": "",
         "price_range": "€€",
-        "verdict": (
-            "Onze budgetkeuze door het smalle ontwerp, de keramische "
-            "coating en de beschikbare reserveonderdelen."
-        ),
-        "award": "💰 Budget keuze",
+        "verdict": "Een praktische keuze voor wie een compacte airfryer met een ruime kooklade en vervangbare bereidingsonderdelen zoekt. De vier vaste temperatuurstanden beperken de precisie bij het instellen.",
+            "award": None,
     },
 
-    "masterpro_rocket_cyclone_5l": {
-        "slug": "masterpro-rocket-cyclone-500-5l",
-        "name": "MasterPRO Rocket Cyclone 500 Airfryer – 5 L",
-        "brand": "MasterPRO",
-        "material": (
-            "Frituurmand met PFAS-vrije keramische antiaanbaklaag"
-        ),
+    "bosch_serie2_maf24ab0_4l": {
+        "slug": "bosch-serie-2-maf24ab0-4l",
+        "name": "Bosch Serie 2 MAF24AB0 Airfryer – 4 L",
+        "brand": "Bosch",
+        "material": "Frituurmand en uitneembaar bakrooster met PFAS-vrije keramische antiaanbaklaag.",
         "features": [
-            "5 liter",
-            "1500 watt",
-            "Digitaal bedieningspaneel",
-            "8 automatische programma’s en handmatige stand",
-            "360°-luchtcirculatiesysteem",
-            "Kijkvenster aan de bovenzijde",
-            "Oververhittingsbeveiliging",
+            "4 liter",
+            "Enkele langwerpige frituurmand met uitneembaar bakrooster",
+            "Frituurmand en bakrooster met PFAS-vrije keramische antiaanbaklaag",
+            "1300 watt",
+            "Temperatuur instelbaar van 40 tot 200 °C in stappen van 5 °C",
+            "Elektronische timer",
+            "6 automatische programma’s",
+            "Digitaal aanraakscherm",
+            "Automatisch pauzeren en hervatten bij het uitnemen en terugplaatsen van de mand",
+            "Frituurmand en bakrooster vaatwasserbestendig",
+            "Afmetingen (b × d × h): 20,9 × 38,5 × 28,3 cm",
         ],
-        "image": ("airfryer-masterpro-rocket-cyclone-500-5l-pfasvrij.webp"
-        ),
+        "comparison": {
+            "capacity": "4 L",
+            "container": "PFAS-vrije keramische antiaanbaklaag",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1300,
+            "temperature_range": "40–200 °C",
+            "program_count": 6,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "20,9 × 38,5 × 28,3 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmand",
+                "Bakrooster",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "image": "airfryer-bosch-serie-2-maf24ab0-4l-zwart.webp",
         "image_path": "images/products/airfryers",
-        "description": (
-            "Airfryer van 5 liter met PFAS-vrije keramische coating, "
-            "acht programma’s, digitaal paneel en kijkvenster."
-        ),
+        "description": "Airfryer met een smalle behuizing en een langwerpige frituurmand. Zowel de mand als het uitneembare bakrooster heeft een keramische antiaanbaklaag.",
         "pros": [
-            "Kijkvenster om de bereiding te volgen",
-            "Acht programma’s en een handmatige stand",
+            "Smal ontwerp van 20,9 cm breed",
+            "Temperatuur instelbaar in stappen van 5 °C",
         ],
         "cons": [
-            "Relatief hoge aanschafprijs",
-            "Productspecificaties zijn voornamelijk via retailers beschikbaar",
+            "Met 38,5 cm relatief diep ondanks de smalle behuizing",
         ],
         "rating": 4.0,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 125.73,
-        "price_last_checked": "2026-07-31",
+        "price": 87.0,
+        "price_last_checked": "2026-12-04",
         "currency": "EUR",
         "availability": "InStock",
         "affiliate_url": "",
-        "retailer_url": (
-            "https://www.amazon.com.be/-/nl/"
-            "MasterPRO-luchtfriteuse-PFAS-vrij-circulatie-"
-            "circulatiesysteem/dp/B0F3P6FW2Y"
-        ),
-        "official_url": "",
+        "retailer_url": "https://www.bosch-home.nl/nl/product/kitchentools/air-fryers/air-fryer-enkele-lade/MAF24AB0",
+        "official_url": "https://www.bosch-home.nl/nl/product/kitchentools/air-fryers/air-fryer-enkele-lade/MAF24AB0",
         "availability_label": "",
-        "price_range": "€€€",
-        "verdict": (
-            "Een complete 5-literairfryer met keramische coating, "
-            "acht programma’s en een praktisch kijkvenster."
-        ),
+        "price_range": "€€",
+        "verdict": "Een praktische airfryer voor kleinere huishoudens met beperkte aanrechtbreedte. De instelbare temperatuur en vaatwasserbestendige onderdelen zijn geschikt voor dagelijks gebruik.",
+        "variants": [],
         "award": None,
     },
-    
-    "wartmann_wm2312af_5l": {
-        "slug": "wartmann-wm2312af-5l",
-        "name": "Wartmann WM-2312 AF \u2013 5 L",
-        "brand": "Wartmann",
-        "material": "Keramische binnenmand",
-        "features": ["5 L", "Extra stille werking", "Kijkvenster"],
-        "image": "airfryer-wartmann-wm2312af-5l-pfasvrij.webp",
-        "image_path": "images/products/airfryers",
-        "description": "Krachtige PFAS-vrije airfryer met een duurzame keramische binnenmand en stille werking. Ideaal voor dagelijks gebruik in middelgrote keukens.",
-        "pros": [
-            "Opvallend stil tijdens gebruik",
-            "Stevige en stabiele bouwkwaliteit",
-        ],
-        "cons": [
-            "Minder uitgebreide menu-instellingen",
-            "Relatief zwaar apparaat",
-        ],
-        "rating": 4,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 119.95,
-        "price_last_checked": "2026-07-31",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "",
-        "retailer_url": "https://www.wartmann.nl/product-page/airfryer-5-7-liter-wm-2312-af-keramisch-ultraview",
-        "price_range": "\u20ac\u20ac",
-        "verdict": "Een stille endegelijk gebouwde PFAS-vrije airfryer die vooral uitblinkt in dagelijks comfort.",
-        "award": "🤫 Stilste model",
-    },
-    "maison_kitchen_5l": {
-        "slug": "maison-kitchen-airfryer-5l",
-        "name": "Maison & Kitchen Airfryer – 5 L",
-        "brand": "Maison & Kitchen",
-        "material": (
-            "Binnenmand met PFAS-vrije antiaanbaklaag"
-        ),
-        "features": [
-            "5 liter",
-            "1500 watt",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Digitaal display met touchbediening",
-        ],
-        "image": "airfryer-maison-kitchen-5l-pfasvrij.webp",
-        "image_path": "images/products/airfryers",
-        "description": (
-            "Airfryer van 5 liter met PFAS-vrije antiaanbaklaag, "
-            "1500 watt vermogen en digitale touchbediening."
-        ),
-        "pros": [
-            "Relatief lage aanschafprijs",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Digitaal display met touchbediening",
-        ],
-        "cons": [
-            "Samenstelling van de antiaanbaklaag wordt niet gespecificeerd",
-            "Fabrikant verstrekt weinig technische details over materialen en constructie",
-        ],
-        "rating": 3.7,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 54.95,
-        "price_last_checked": "2026-10-18",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fmaison-kitchen-airfryer-heteluchtfriteuse-pfas-vrij-1500w-5l-inhoud-80-c-tot-200-c-zwart%2F9300000197704759%2F&name=Maison%20%26%20Kitchen%20Airfryer%20-%20Heteluchtfriteuse%20-%20PFAS-vrij%20-%201500W%20-%205L%20Inhoud%20-%2080%C2%BAC...",
-        "retailer_url": "https://www.bol.com/nl/nl/p/maison-kitchen-airfryer-heteluchtfriteuse-pfas-vrij-1500w-5l-inhoud-80-c-tot-200-c-zwart/9300000197704759/",
-        "official_url": (
-            "https://www.maisonandkitchen.nl/products/"
-            "airfryer-5l-pfas-vrij"
-        ),
-        "availability_label": "",
-        "price_range": "€",
-        "verdict": (
-            "De goedkoopste 5-literoptie, maar met minder uitgebreide "
-            "productspecificaties dan de andere modellen."
-        ),
-        "award": None,
-    },
+
+
     "ninja_crispi_4in1": {
         "slug": "ninja-crispi-4-in-1",
         "name": "Ninja CRISPi 4-in-1 Airfryer",
         "brand": "Ninja",
-        "material": (
-            "TempWare glazen bereidingsschalen met keramisch "
-            "gecoate crispplaten"
-        ),
+        "material": "Ongecoate glazen bereidingsschalen en stalen crispplaten met PFAS-vrije keramische antiaanbaklaag.",
         "features": [
-            "Glazen schalen van 1,4 en 3,8 liter",
+            "Verwisselbare glazen schalen van 1,4 en 3,8 liter",
+            "Eén kookzone met afneembare verwarmingsunit",
+            "Ongecoate glazen schalen en stalen crispplaten met PFAS-vrije keramische antiaanbaklaag",
             "1700 watt",
-            "4 functies: Air Fry, Roast, Keep Warm en Recrisp",
-            "Vaatwasserbestendige glazen schalen",
-            "Afsluitdeksels voor beide schalen",
-            "Modulair en draagbaar PowerPod-systeem",
+            "Temperatuur niet handmatig instelbaar",
+            "4 kookfuncties: airfryen, braden, warmhouden en opnieuw krokant maken",
+            "Twee glazen schalen, twee crispplaten, twee afsluitdeksels en een adapter",
+            "Schalen, crispplaten, deksels en adapter vaatwasserbestendig",
         ],
+        "comparison": {
+            "capacity": "1,4 of 3,8 L",
+            "container": "Ongecoat glas",
+            "crisp_plate": "Staal met PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1700,
+            "temperature_range": "Vaste temperatuur per functie",
+            "program_count": 4,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "30,4 × 24,8 × 34,5 cm (fabrieksopgave FN101EUGY)",
+            "dishwasher_safe_parts": [
+                "Glazen schalen",
+                "Crispplaten",
+                "Deksels",
+                "Adapter",
+            ],
+            "spare_parts": "Glazen schalen en accessoires verkrijgbaar",
+        },
         "image": "airfryer-ninja-crispi-4in1.webp",
         "image_path": "images/products/airfryers",
         "variants": [
@@ -270,8 +173,8 @@ PRODUCTS = {
                 "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-4-in-1-compacte-glazen-airfryer-blauw-fn101eugy%2F9300000236296742%2F&name=Ninja%20CRISPi%204-in-1%20Airfryer%20-%20Glazen%20kooksysteem%20-%203.8L%20en%201.4L%20schalen",
                 "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-4-in-1-compacte-glazen-airfryer-blauw-fn101eugy/9300000236296742/",
                 "official_url": "https://www.sharkninja.nl/ninja-crispi-4-in-1-airfryer-met-glazen-vershoudschalen-antraciet/FN101EUGY.html?dwvar_FN101EUGY_color=666e7c",
-                "price": 135.00,
-                "price_last_checked": "2026-10-15",
+                "price": 131.00,
+                "price_last_checked": "2026-12-04",
             },
             {
                 "name": "Groen",
@@ -282,8 +185,8 @@ PRODUCTS = {
                 "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-4-in-1-compacte-glazen-airfryer-groen-fn101eusg%2F9300000236187102%2F&name=Ninja%20CRISPi%20Glazen%20Airfryer%20-%204-in-1%20-%203.8L%20%26%201.4L%20schalen%20-%20FN101EUSG",
                 "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-4-in-1-compacte-glazen-airfryer-groen-fn101eusg/9300000236187102/",
                 "official_url": "https://www.sharkninja.nl/ninja-crispi-4-in-1-airfryer-met-glazen-vershoudschalen-groen/FN101EUSG.html?dwvar_FN101EUSG_color=afbebb",
-                "price": 154.99,
-                "price_last_checked": "2026-10-15",
+                "price": 136.00,
+                "price_last_checked": "2026-12-04",
             },
             {
                 "name": "Stone",
@@ -294,29 +197,26 @@ PRODUCTS = {
                 "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-4-in-1-compacte-glazen-airfryer-grijs-fn101eust%2F9300000236296743%2F&name=Ninja%20CRISPi%204-in-1%20Glazen%20Airfryer%20-%203.8L%20%26%201.4L%20schalen%20-%20FN101EUST",
                 "retailer_url": "",
                 "official_url": "https://www.sharkninja.nl/ninja-crispi-4-in-1-airfryer-met-glazen-vershoudschalen-beige/FN101EUST.html?dwvar_FN101EUST_color=c5beb6",
-                "price": 139.95,
-                "price_last_checked": "2026-10-15",
+                "price": 141.57,
+                "price_last_checked": "2026-12-04",
             },
         ],
-        "description": (
-            "Modulaire airfryer met glazen bereidingsschalen van 1,4 en "
-            "3,8 liter, een losse 1700 watt PowerPod en vier kookfuncties."
-        ),
-        "pros": [
-            "Bereiden, serveren en bewaren in dezelfde glazen schaal",
-            "Twee verschillende formaten glazen schaal meegeleverd",
-            "Glazen schalen en losse accessoires zijn afzonderlijk verkrijgbaar",
-        ],
-        "cons": [
-            "Duurder dan verschillende traditionele 5-literairfryers",
-            "Grootste meegeleverde schaal heeft een inhoud van 3,8 liter",
-            "Slechts vier kookfuncties",
-        ],
-        "rating": 4.5,
+            "description": "Airfryer met twee verwisselbare glazen bereidingsschalen, stalen crispplaten met keramische antiaanbaklaag en een afneembare verwarmingsunit.",
+            "pros": [
+                "Bereiden, serveren en bewaren in dezelfde glazen schaal",
+                "Twee verwisselbare schaalformaten die stapelbaar zijn voor compacte opslag",
+                "Glazen schalen en accessoires afzonderlijk verkrijgbaar",
+            ],
+            "cons": [
+                "Temperatuur niet handmatig instelbaar",
+                "Bij volle belading werden frieten in een onafhankelijke praktijktest ongelijkmatig gaar",
+                "Verwarmingsunit moet worden opgetild om voedsel tussentijds om te schudden",
+            ],
+        "rating": 3.5,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 109.00,
-        "price_last_checked": "2026-08-15",
+        "price": 131.00,
+        "price_last_checked": "2026-12-04",
         "currency": "EUR",
         "availability": "InStock",
         "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-4-in-1-compacte-glazen-airfryer-blauw-fn101eugy%2F9300000236296742%2F&name=Ninja%20CRISPi%204-in-1%20Airfryer%20-%20Glazen%20kooksysteem%20-%203.8L%20en%201.4L%20schalen",
@@ -327,53 +227,223 @@ PRODUCTS = {
             "vershoudschalen-antraciet-fn101eugy-zidFN101EUGY"
         ),
         "availability_label": "Tijdelijk uitverkocht bij de fabrikant",
-        "price_range": "€€",
-        "verdict": (
-            "Een onderscheidende compacte airfryer voor wie liever in glas "
-            "bereidt en dezelfde schalen ook wil gebruiken voor serveren "
-            "en bewaren."
-        ),
+        "price_range": "€€€",
+            "verdict": "Een praktische keuze voor kleinere porties en het opwarmen van maaltijden in glazen schalen. De beperkte temperatuurregeling en wisselende bakresultaten bij volle belading beperken de veelzijdigheid.",
         "award": None,
     },
+
+        "ninja_crispi_pro_xl_7in1": {
+            "slug": "ninja-crispi-pro-xl-7-in-1",
+            "name": "Ninja CRISPi Pro XL 7-in-1 Airfryer",
+            "brand": "Ninja",
+            "material": "Ongecoate glazen bereidingsschalen en stalen crispplaten met PFAS-vrije keramische antiaanbaklaag.",
+            "features": [
+                "Verwisselbare glazen schalen van 2,3 en 5,7 liter",
+                "Eén kookzone met verwisselbare bereidingsschalen en afneembare basis",
+                "Ongecoate glazen schalen en stalen crispplaten met PFAS-vrije keramische antiaanbaklaag",
+                "2050 watt",
+                "Handmatig instelbare temperatuur tot 240 °C, afhankelijk van de kookfunctie",
+                "7 kookfuncties, waaronder airfryen, bakken, braden, drogen, deeg laten rijzen en opnieuw krokant maken",
+                "Digitaal display met draaiknop",
+                "Twee glazen schalen, twee crispplaten en twee afsluitdeksels",
+                "Glazen schalen en crispplaten vaatwasserbestendig; deksels in het bovenste rek",
+            ],
+            "comparison": {
+                "capacity": "2,3 of 5,7 L",
+                "container": "Ongecoat glas",
+                "crisp_plate": "Staal met PFAS-vrije keramische antiaanbaklaag",
+                "power_w": 2050,
+                "temperature_range": "Handmatig; tot 240 °C (functieafhankelijk)",
+                "program_count": 7,
+                "zone_layout": "",
+                "zone_functions": "",
+                "dimensions": "31,0 × 30,0 × 27,9 cm",
+                "dishwasher_safe_parts": [
+                    "Glazen schalen",
+                    "Crispplaten",
+                    "Deksels (bovenste rek)",
+                ],
+                "spare_parts": "Glazen schalen verkrijgbaar",
+            },
+            "image": "airfryer-ninja-crispi-pro-xl-5-7l-marineblauw.webp",
+            "image_path": "images/products/airfryers",
+            "variants": [
+                {
+                    "name": "Asgrijs",
+                    "image": (
+                        "airfryer-ninja-crispi-pro-xl-5-7l-asgrijs.webp"
+                    ),
+                    "hex": "#808080",
+                    "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy%2F9300000271107787%2F&name=Ninja%20CRISPi%20PRO%20XL%20Glazen%20Airfryer%20met%207%20kookfuncties%20-%20Airfryen%2C%20Bakken%2C%20Braden%2C...",
+                    "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy/9300000271107787/",
+                    "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---asgrijs/AS101EUGY.html?dwvar_AS101EUGY_color=5B6A69",
+                    "price": 219.99,
+                    "price_last_checked": "2026-12-04",
+                },
+                {
+                    "name": "Marineblauw",
+                    "image": (
+                        "airfryer-ninja-crispi-pro-xl-5-7l-marineblauw.webp"
+                    ),
+                    "hex": "#000000",
+                    "affiliate_url": "",
+                    "retailer_url": "",
+                    "official_url": (
+                        "https://ninjakitchen.nl/product/"
+                        "ninja-crispi-pro-xl-7-in-1-glazen-airfryer-"
+                        "marineblauw-zidAS101EUCY"
+                    ),
+                    "price": 189.00,
+                    "price_last_checked": "2026-12-05",
+                },
+                {
+                    "name": "Gebroken Wit",
+                    "image": (
+                        "airfryer-ninja-crispi-pro-xl-5-7l-gebroken-wit.webp"
+                    ),
+                    "hex": "#ECE9DF",
+                    "affiliate_url": "",
+                    "retailer_url": "",
+                    "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---gebroken-wit/AS101EULG.html?dwvar_AS101EULG_color=bebfbd",
+                    "price": 189.00,
+                    "price_last_checked": "2026-12-05",
+                },
+                {
+                    "name": "Rose",
+                    "image": (
+                        "airfryer-ninja-crispi-pro-xl-5-7l-rose.webp"
+                    ),
+                    "hex": "#FDDDE6",
+                    "affiliate_url": "",
+                    "retailer_url": "",
+                    "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---rose/AS101EURS.html?dwvar_AS101EURS_color=e4bdbf",
+                    "price": 189.00,
+                    "price_last_checked": "2026-12-05",
+                },
+            ],
+            "description": "Airfryer met twee verwisselbare glazen bereidingsschalen, een afneembare basis en stalen crispplaten met keramische antiaanbaklaag.",
+            "pros": [
+                "Twee verwisselbare glazen bereidingsschalen van 2,3 en 5,7 liter",
+                "Handmatig instelbare temperatuur en functies voor drogen en deeg laten rijzen",
+                "Bereiden, serveren en bewaren in dezelfde schaal",
+            ],
+            "cons": [
+                "Grote glazen schaal is zwaar wanneer deze gevuld is",
+                "Temperatuurschommelingen vastgesteld in een onafhankelijke praktijktest",
+                "Hoge aanschafprijs",
+            ],
+            "rating": 4.0,
+            "rating_count": None,
+            "rating_source": "editorial",
+            "price": 189.0,
+            "price_last_checked": "2026-12-04",
+            "currency": "EUR",
+            "availability": "",
+            "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy%2F9300000271107787%2F&name=Ninja%20CRISPi%20PRO%20XL%20Glazen%20Airfryer%20met%207%20kookfuncties%20-%20Airfryen%2C%20Bakken%2C%20Braden%2C...",
+            "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy/9300000271107787/",
+            "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---gebroken-wit/AS101EULG.html",
+            "availability_label": "",
+            "price_range": "€€€€",
+            "verdict": "Onze premiumkeuze voor wie een veelzijdige airfryer met glazen bereidingsschalen zoekt. De twee schaalformaten en handmatige temperatuurregeling bieden flexibiliteit, maar gaan gepaard met een hoge aanschafprijs.",
+            "award": "💎 Premium keuze",
+        },
 
     "seeger_clearfry_glass_4_5l": {
         "slug": "seeger-clearfry-glazen-airfryer-4-5l",
         "name": "Seeger ClearFry Glazen Airfryer – 2,5 / 4,5 L",
         "brand": "Seeger",
         "material": (
-            "Twee verwisselbare glazen kookschalen van 2,5 en 4,5 liter"
+            "Ongecoate glazen bereidingsschalen en een "
+            "bakplaat met PFAS-vrije keramische antiaanbaklaag"
         ),
         "features": [
+            "2,5 of 4,5 liter",
             "1500 watt",
-            "6 kookprogramma’s",
             "Temperatuur instelbaar van 60 tot 200 °C",
+            "6 kookfuncties",
             "Timer tot 320 minuten",
-            "Glazen kookschalen geschikt voor de vaatwasser",
-            "Meegeleverde deksels voor beide glazen schalen",
+            "Twee verwisselbare glazen bereidingsschalen",
+            "Afneembare verwarmingsunit",
+            "Digitaal display met druktoetsen",
+            "Twee meegeleverde bewaardeksels",
             "Inclusief hittebestendige siliconen onderzetter",
+            "Vaatwasserbestendige glazen schalen en bakplaat; deksels in het bovenste rek",
+            "Verkrijgbaar in twee kleuren",
         ],
         "image": "airfryer-seeger-clearfry-glass-4-5l.webp",
         "image_path": "images/products/airfryers",
+        "variants": [
+            {
+                "name": "Zwart",
+                "image": "airfryer-seeger-clearfry-glass-4-5l.webp",
+                "hex": "#000000",
+                "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fseeger-clearfry-glazen-airfryer-6-programma-s-pfas-vrij-60-c-tot-200-c-2-5l-4-5l-glazen-containers-zwart%2F9300000330982631%2F&name=Seeger%20ClearFry%20Glazen%20Airfryer%20-%206%20Programma%27s%20-%20PFAS-Vrij%20-%2060%C2%B0C%20Tot%20200%C2%B0C%20-%202.5L%20%2B...",
+                "retailer_url": (
+                    "https://www.bol.com/nl/nl/p/"
+                    "seeger-clearfry-glazen-airfryer-6-programma-s-pfas-vrij-"
+                    "60-c-tot-200-c-2-5l-4-5l-glazen-containers-zwart/"
+                    "9300000330982631/"
+                ),
+                "official_url": (
+                    "https://myseeger.com/nl-nl/products/"
+                    "seeger-clearfry-glazen-airfryer-zwart"
+                ),
+                "price": 99.99,
+                "price_last_checked": "2026-12-09",
+            },
+            {
+                "name": "Beige",
+                "image": "airfryer-seeger-clearfry-glass-4-5l-beige.webp",
+                "hex": "#D7C8B6",
+                "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fseeger-clearfry-glazen-airfryer-6-programma-s-pfas-vrij-60-c-tot-200-c-2-5l-4-5l-glazen-containers-beige%2F9300000331006097%2F&name=Seeger%20ClearFry%20Glazen%20Airfryer%20-%206%20Programma%27s%20-%20PFAS-Vrij%20-%2060%C2%B0C%20Tot%20200%C2%B0C%20-%202.5L%20%2B...",
+                "retailer_url": (
+                    "https://www.bol.com/nl/nl/p/"
+                    "seeger-clearfry-glazen-airfryer-6-programma-s-pfas-vrij-"
+                    "60-c-tot-200-c-2-5l-4-5l-glazen-containers-beige/"
+                    "9300000331006097/"
+                ),
+                "price": 99.99,
+                "price_last_checked": "2026-12-09",
+            },
+        ],
         "description": (
-            "PFAS-vrije glazen airfryer met verwisselbare kookschalen van "
-            "2,5 en 4,5 liter, zes kookprogramma’s en een temperatuurbereik "
-            "van 60 tot 200 °C."
+            "Airfryer met twee verwisselbare glazen bereidingsschalen "
+            "van 2,5 en 4,5 liter, een afneembare verwarmingsunit "
+            "en handmatige temperatuurregeling."
         ),
         "pros": [
-            "Twee verwisselbare glazen kookschalen van 2,5 en 4,5 liter",
-            "Glazen bakken zonder tefloncoating en met goed zicht op de bereiding",
-            "Zes kookfuncties waaronder bakken, opwarmen en drogen",
-            "Glazen schalen kunnen met de meegeleverde deksels ook worden gebruikt voor bewaren",
+            "Twee verwisselbare glazen bereidingsschalen voor verschillende portiegroottes",
+            "Goed zicht op de bereiding door de transparante glazen schalen",
+            "Bereiden, serveren en bewaren in dezelfde schaal",
+            "Handmatig instelbare temperatuur en zes kookfuncties",
         ],
         "cons": [
-            "De twee glazen kookschalen kunnen niet gelijktijdig worden gebruikt",
-            "De onderzijde van de verwarmingsunit kan na gebruik nog langere tijd heet blijven",
+            "Losse bereidingsschalen en bakplaten zijn nog niet verkrijgbaar",
+            "Verwarmingsunit moet worden opgetild om "
+            "voedsel tussentijds om te schudden",
         ],
-        "rating": 4.5,
+        "comparison": {
+            "capacity": "2,5 of 4,5 L",
+            "container": "Ongecoat glas",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1500,
+            "temperature_range": "60–200 °C",
+            "program_count": 6,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "28,4 × 26,8 × 29,7 cm",
+            "dishwasher_safe_parts": [
+                "Glazen schalen",
+                "Bakplaat",
+                "Deksels (bovenste rek)",
+            ],
+            "spare_parts": "Niet verkrijgbaar",
+        },
+        "rating": 3.5,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 114.99,
-        "price_last_checked": "2026-10-15",
+        "price": 100.00,
+        "price_last_checked": "2026-12-09",
         "currency": "EUR",
         "availability": "InStock",
         "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fseeger-clearfry-glazen-airfryer-6-programma-s-pfas-vrij-60-c-tot-200-c-2-5l-4-5l-glazen-containers-zwart%2F9300000330982631%2F&name=Seeger%20ClearFry%20Glazen%20Airfryer%20-%206%20Programma%27s%20-%20PFAS-Vrij%20-%2060%C2%B0C%20Tot%20200%C2%B0C%20-%202.5L%20%2B...",
@@ -390,247 +460,168 @@ PRODUCTS = {
         "availability_label": "",
         "price_range": "€€€",
         "verdict": (
-            "Een aantrekkelijke glazen airfryer met twee verwisselbare formaten, "
-            "zes kookfuncties. Vooral "
-            "interessant als betaalbaarder alternatief voor duurdere glazen airfryers."
+            "Een veelzijdige glazen airfryer voor wie kleinere en grotere "
+            "porties wil bereiden met handmatig instelbare temperatuur. "
+            "De verwisselbare schalen en bewaardeksels bieden flexibiliteit, "
+            "maar het ontbreken van vervangende schalen en bakplaten "
+            "is een aandachtspunt."
         ),
         "award": None,
     },
 
-# XL PFAS-VRIJE AIRFRYERS
-    "inventum_gf730hldb_7_3l": {
-        "slug": "inventum-gf730hldb-7-3l",
-        "name": "Inventum GF730HLDB Airfryer – 7,3 L",
-        "brand": "Inventum",
+    "russell_hobbs_satisfry_27610_56_4_3l": {
+        "slug": "russell-hobbs-satisfry-27610-56-4-3l",
+        "name": "Russell Hobbs Satisfry Airfryer – 4,3 L",
+        "brand": "Russell Hobbs",
         "material": (
-            "Binnenpan en frituurmand met PFAS-vrije antiaanbaklaag"
+            "Stalen frituurmand met PFAS-vrije antiaanbaklaag "
+            "en een crispplaat met PFAS-vrije keramische antiaanbaklaag"
         ),
         "features": [
-            "7,3 liter",
-            "8 automatische programma’s",
-            "Stoomfunctie",
-            "Crispyfunctie",
-            "Verlicht kleurendisplay",
-            "Vaatwasserbestendige onderdelen",
-            "Geschikt voor maximaal 1.500 gram friet",
+            "4,3 liter",
+            "1300 watt",
+            "Temperatuur instelbaar van 40 tot 200 °C",
+            "9 automatische programma’s",
+            "Digitaal touchscreen",
+            "Schudherinnering bij geselecteerde programma’s",
+            "Uitneembare crispplaat",
+            "Vaatwasserbestendige frituurmand en crispplaat "
+            "(handwas aanbevolen)",
         ],
-        "image": (
-            "airfryer-inventum-gf730hldb-7-3l-pfasvrij.webp"
-        ),
+        "image": "airfryer-russell-hobbs-satisfry-27610-56-4-3l.webp",
         "image_path": "images/products/airfryers",
         "description": (
-            "Airfryer van 7,3 liter met stoomfunctie, crispyfunctie, "
-            "acht automatische programma’s en PFAS-vrije antiaanbaklaag."
+            "Airfryer met een inhoud van 4,3 liter, "
+            "een uitneembare crispplaat, negen automatische programma’s "
+            "en handmatige temperatuurregeling."
         ),
         "pros": [
-            "Stoomfunctie voor bereidingen waarbij extra vocht gewenst is",
-            "Aparte crispyfunctie en acht automatische programma’s",
-            "Ruime inhoud en vaatwasserbestendige onderdelen",
+            "Temperatuur instelbaar vanaf 40 °C",
+            "Negen automatische programma’s, waaronder drogen en opwarmen",
+            "Schudherinnering bij geselecteerde programma’s",
         ],
-        "cons": [
-            "Geen warmhoudfunctie",
-            "Keramische samenstelling van de antiaanbaklaag niet bevestigd",
-        ],
-        "rating": 4.7,
+        "cons": [],
+        "comparison": {
+            "capacity": "4,3 L",
+            "container": "Staal met PFAS-vrije antiaanbaklaag",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1300,
+            "temperature_range": "40–200 °C",
+            "program_count": 9,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "26,3 × 34,4 × 28,1 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmand (handwas aanbevolen)",
+                "Crispplaat (handwas aanbevolen)",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.0,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 109.00,
-        "price_last_checked": "2026-07-31",
+        "price": 62.00,
+        "price_last_checked": "2026-12-10",
         "currency": "EUR",
         "availability": "InStock",
         "affiliate_url": "",
-        "retailer_url": (
-            "https://www.expert.nl/"
-            "inventum-gf730hldb-372644213"
-        ),
+        "retailer_url": "https://www.wehkamp.nl/russell-hobbs-satisfry-airfryer-4-3l-27610-56-17550476/",
         "official_url": (
-            "https://www.inventum.eu/kleine-keukenapparaten/"
-            "airfryers/gf730hldb/"
+            "https://nl.russellhobbs.com/product/"
+            "satisfry-airfryer-4-3l"
         ),
         "availability_label": "",
         "price_range": "€€",
         "verdict": (
-            "Onze beste keuze door de combinatie van 7,3 liter inhoud, "
-            "stoomfunctie, crispyfunctie en acht automatische programma’s."
+            "Een praktische compacte airfryer met een breed "
+            "temperatuurbereik en negen automatische programma’s. "
+            "Geschikt voor kleinere huishoudens die verschillende "
+            "gerechten willen bereiden."
         ),
-        "award": "🏆 Beste keuze",
+        "award": None,
     },
 
-    "princess_182280_8l": {
-        "slug": "princess-182280-8l",
-        "name": "Princess 182280 Digital Airfryer – 8 L",
-        "brand": "Princess",
+    "russell_hobbs_satisfry_27620_56_5_5l": {
+        "slug": "russell-hobbs-satisfry-27620-56-5-5l",
+        "name": "Russell Hobbs Satisfry Airfryer – 5,5 L",
+        "brand": "Russell Hobbs",
         "material": (
-            "Binnenmand met PFAS-vrije antiaanbaklaag"
+            "Frituurmand met PFAS-vrije siliconen antiaanbaklaag "
+            "en een crispplaat met PFAS-vrije keramische antiaanbaklaag"
         ),
         "features": [
-            "8 liter",
-            "BPA-vrij",
-            "2000 watt",
-            "Dubbel verwarmingselement",
-            "8 automatische programma’s",
-            "Digitaal led-touchscreen",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Timer",
-            "Voorverwarmfunctie",
+            "5,5 liter",
+            "1500 watt",
+            "Temperatuur instelbaar van 40 tot 200 °C",
+            "9 automatische programma’s",
+            "Digitaal touchscreen",
+            "Schudherinnering bij geselecteerde programma’s",
+            "Uitneembare crispplaat",
+            "Vaatwasserbestendige frituurmand en crispplaat "
+            "(handwas aanbevolen)",
         ],
-        "image": (
-            "airfryer-princess-182280-8l-pfasvrij.webp"
-        ),
+        "image": "airfryer-russell-hobbs-satisfry-27620-56-5-5l.webp",
         "image_path": "images/products/airfryers",
         "description": (
-            "Airfryer van 8 liter met dubbel verwarmingselement, "
-            "2000 watt, acht automatische programma’s en touchscreen."
+            "Airfryer met een inhoud van 5,5 liter, "
+            "een uitneembare crispplaat, negen automatische programma’s "
+            "en handmatige temperatuurregeling."
         ),
         "pros": [
-            "Dubbel verwarmingselement",
-            "Hoog vermogen van 2000 watt",
-            "Zeer lage aanschafprijs voor een model van 8 liter",
+            "Ruime bereidingscapaciteit van 5,5 liter "
+            "voor een compacte airfryer",
+            "Temperatuur instelbaar vanaf 40 °C",
+            "Schudherinnering bij geselecteerde programma’s",
+            "Lage aanschafprijs",
         ],
-        "cons": [
-            "Keramische samenstelling van de antiaanbaklaag niet bevestigd",
-            "Groot 8-literformaat vraagt voldoende aanrechtruimte",
-        ],
-        "rating": 4.5,
+        "cons": [],
+        "comparison": {
+            "capacity": "5,5 L",
+            "container": "PFAS-vrije siliconen antiaanbaklaag",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1500,
+            "temperature_range": "40–200 °C",
+            "program_count": 9,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "28 × 36,1 × 30,5 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmand (handwas aanbevolen)",
+                "Crispplaat (handwas aanbevolen)",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.0,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 54.99,
-        "price_last_checked": "2026-08-07",
+        "price": 58.30,
+        "price_last_checked": "2026-12-10",
         "currency": "EUR",
         "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fprincess-182280-digitale-airfryer-8l-dual-heating-digitaal-led-touchscreen-pfas-vrij-makkelijk-schoon-te-maken%2F9300000221571449%2F&name=Princess%20Digitale%20Airfryer%208L%20-%20Dual%20heating%20-%20LED-touchscreen%20-%20PFAS-vrij%20-%20182280",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Frussell-hobbs-satisfry-5-5l-airfryer-heteluchtfriteuse-27620-56%2F9300000225185659%2F&name=Russell%20Hobbs%20Satisfry%20Airfryer%20-%205.5L%20-%20Heteluchtfriteuse%20-%209%20programma%27s%20-%2027620-56",
         "retailer_url": (
             "https://www.bol.com/nl/nl/p/"
-            "princess-182280-digitale-airfryer-8l-dual-heating-"
-            "digitaal-led-touchscreen-pfas-vrij-makkelijk-"
-            "schoon-te-maken/9300000221571449/"
+            "russell-hobbs-satisfry-5-5l-airfryer-heteluchtfriteuse-27620-56/"
+            "9300000225185659/"
         ),
         "official_url": (
-            "https://www.princesshome.eu/en-gb/"
-            "princess-182280-digital-airfryer-8-l-"
-            "01.182280.01.001"
+            "https://de.russellhobbs.com/"
+            "satisfry-air-fryer-5-5l"
         ),
         "availability_label": "",
         "price_range": "€",
         "verdict": (
-            "Onze budgetkeuze door de 8 liter inhoud, het dubbele "
-            "verwarmingselement en het hoge vermogen van 2000 watt."
+            "Onze budgetkeuze voor wie een ruime airfryer zoekt "
+            "tegen een toegankelijke aanschafprijs. De capaciteit "
+            "van 5,5 liter en het brede temperatuurbereik maken "
+            "hem geschikt voor uiteenlopende bereidingen."
         ),
         "award": "💰 Budget keuze",
     },
 
+# XL (≥ 6 L) PFAS-VRIJE AIRFRYERS
 
-    "greenpan_bistro_xxl_7_2l": {
-        "slug": "greenpan-bistro-xxl-7-2l",
-        "name": "GreenPan Bistro XXL Airfryer – 7,2 L",
-        "brand": "GreenPan",
-        "material": (
-            "Frituurmand met PFAS-vrije keramische antiaanbaklaag"
-        ),
-        "features": [
-            "7,2 liter",
-            "1650 watt",
-            "11 automatische programma’s",
-            "Digitaal led-touchscreen",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Timer tot 60 minuten",
-            "Automatische uitschakeling bij verwijderen van de mand",
-            "Oververhittingsbeveiliging",
-            "Verkrijgbaar in meerdere kleuren",
-        ],
-        "image": (
-            "airfryer-greenpan-bistro-xxl-7-2l-black.webp"
-        ),
-        "image_path": "images/products/airfryers",
-        "variants": [
-            {
-                "name": "Zwart",
-                "image": (
-                    "airfryer-greenpan-bistro-xxl-7-2l-black.webp"
-                ),
-                "hex": "#000000",
-                "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fgreenpan-bistro-xl-airfryer-7-2l-11-programma-s-zwart-pfas-vrij%2F9300000157443808%2F&name=GreenPan%20Bistro%20XL%20Airfryer%20-%207.2L%20-%2011%20programma%27s%20-%20PFAS-vrij",
-                "retailer_url": (
-                    "https://www.bol.com/nl/nl/p/"
-                    "greenpan-bistro-xl-airfryer-7-2l-"
-                    "11-programma-s-zwart-pfas-vrij/"
-                    "9300000157443808/"
-                ),
-                "price": 126.99,
-                "price_last_checked": "2026-08-07",
-            },
-            {
-                "name": "Pine Green",
-                "image": (
-                    "airfryer-greenpan-bistro-xxl-7-2l-pine-green.webp"
-                ),
-                "hex": "#01796F",
-                "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fgreenpan-bistro-xxl-airfryer-pine-green-cc008959-001%2F9300000224669079%2F&name=GreenPan%20Bistro%20XL%20Airfryer%207%2C2L%20-%20PFAS%20vrij%20Pine%20Green",
-                "retailer_url": (
-                    "https://www.bol.com/nl/nl/p/"
-                    "greenpan-bistro-xxl-airfryer-pine-green-"
-                    "cc008959-001/9300000224669079/"
-                ),
-                "price": 150.99,
-                "price_last_checked": "2026-08-07",
-            },
-            {
-                "name": "Smokey Blue",
-                "image": (
-                    "airfryer-greenpan-bistro-xxl-7-2l-smokey-blue.webp"
-                ),
-                "hex": "#6B8A93",
-                "affiliate_url": "",
-                "retailer_url": (
-                    "https://greenpan.nl/products/"
-                    "bistro-xl-airfryer-sky-blue"
-                ),
-                "official_url": (
-                    "https://greenpan.nl/products/"
-                    "bistro-xl-airfryer-sky-blue"
-                ),
-                "price": 124.90,
-                "price_last_checked": "2026-07-31",
-            },
-        ],
-        "description": (
-            "Airfryer van 7,2 liter met PFAS-vrije keramische "
-            "antiaanbaklaag, elf programma’s en digitaal touchscreen."
-        ),
-        "pros": [
-            "Elf automatische programma’s",
-            "Verkrijgbaar in meerdere kleuruitvoeringen",
-        ],
-        "cons": [
-            "Hoger geprijsd dan verschillende 8-litermodellen",
-            "Behuizing vraagt relatief veel aanrechtruimte",
-        ],
-        "rating": 4.6,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 126.99,
-        "price_last_checked": "2026-08-07",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fgreenpan-bistro-xl-airfryer-7-2l-11-programma-s-zwart-pfas-vrij%2F9300000157443808%2F&name=GreenPan%20Bistro%20XL%20Airfryer%20-%207.2L%20-%2011%20programma%27s%20-%20PFAS-vrij",
-        "retailer_url": (
-            "https://www.bol.com/nl/nl/p/"
-            "greenpan-bistro-xl-airfryer-7-2l-"
-            "11-programma-s-zwart-pfas-vrij/"
-            "9300000157443808/"
-        ),
-        "official_url": (
-            "https://greenpan.nl/products/bistro-xl-airfryer"
-        ),
-        "availability_label": "",
-        "price_range": "€€€",
-        "verdict": (
-            "Onze premiumkeuze door de keramische coating, elf "
-            "programma’s en de ruime keuze uit kleuruitvoeringen."
-        ),
-        "award": "💎 Premium keuze",
-    },
-
+    # INACTIEF: buiten de huidige ranking; niet herbeoordeeld in deze update.
     "bourgini_slimfit_pure_8l": {
         "slug": "bourgini-slimfit-pure-xxl-8l",
         "name": "Bourgini Slimfit Airfryer Pure XXL – 8 L",
@@ -718,407 +709,274 @@ PRODUCTS = {
         ),
         "award": None,
     },
-    
-    "maison_kitchen_8l": {
-        "slug": "maison-kitchen-airfryer-8l",
-        "name": "Maison & Kitchen Airfryer – 8 L",
-        "brand": "Maison & Kitchen",
+
+    "cosori_iconic_single_6_2l": {
+        "slug": "cosori-iconic-single-6-2l",
+        "name": "Cosori Iconic Single RVS Airfryer – 6,2 L",
+        "brand": "Cosori",
         "material": (
-            "Binnenmand met PFAS-vrije antiaanbaklaag"
+            "Frituurmand en crispplaat met PFAS-vrije keramische "
+            "antiaanbaklaag en een roestvrijstalen behuizing"
         ),
         "features": [
-            "8 liter",
-            "1800 watt",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Digitaal display met touchbediening",
+            "6,2 liter",
+            "Roestvrijstalen behuizing",
+            "Frituurmand en crispplaat met PFAS-vrije keramische antiaanbaklaag",
+            "1725 watt",
+            "Temperatuur instelbaar van 30 tot 230 °C",
+            "Timer tot 24 uur, afhankelijk van de kookfunctie",
+            "6 kookfuncties: airfryen, braden, bakken, "
+            "opwarmen, drogen en deeg laten rijzen",
+            "Gelijkstroommotor met vijf ventilatorsnelheden",
+            "Touchscreen van gehard glas",
+            "App-ondersteuning via wifi",
+            "Instelbare schudherinnering",
+            "Frituurmand met vergrendeling tegen onbedoeld openen",
+            "Vaatwasserbestendige frituurmand en crispplaat",
+            "Afmetingen: 30 × 41,7 × 29,5 cm (b × d × h)",
         ],
-        "image": "airfryer-maison-kitchen-8l.webp",
+        "image": "airfryer-cosori-iconic-single-6-2l.webp",
         "image_path": "images/products/airfryers",
         "description": (
-            "Airfryer van 8 liter met PFAS-vrije antiaanbaklaag, "
-            "1800 watt en digitale touchbediening."
+            "Airfryer met een inhoud van 6,2 liter, een roestvrijstalen "
+            "behuizing en keramisch gecoate bereidingsonderdelen. "
+            "Uitgevoerd met vijf ventilatorsnelheden, zes kookfuncties "
+            "en app-ondersteuning."
         ),
         "pros": [
-            "Ruime inhoud van 8 liter",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Relatief lage aanschafprijs",
+            "Goede en gelijkmatige bakresultaten in meerdere "
+            "onafhankelijke praktijktests",
+            "Nauwkeurige temperatuurregeling volgens onafhankelijk onderzoek",
+            "Degelijke roestvrijstalen behuizing met een "
+            "bedieningspaneel van gehard glas",
+            "Breed temperatuurbereik van 30 tot 230 °C, "
+            "ook geschikt voor drogen en deeg laten rijzen",
+            "Kookinstellingen en aanvullende recepten beschikbaar via de app",
         ],
         "cons": [
-            "Samenstelling van de antiaanbaklaag wordt niet gespecificeerd",
-            "Fabrikant verstrekt weinig technische details over materialen en constructie",
+            "Relatief hoge aanschafprijs voor een airfryer "
+            "met een inhoud van 6,2 liter",
+            "Friet kan door de relatief grote openingen "
+            "in de crispplaat vallen",
         ],
-        "rating": 3.8,
+        "comparison": {
+            "capacity": "6,2 L",
+            "container": "PFAS-vrije keramische antiaanbaklaag",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1725,
+            "temperature_range": "30–230 °C",
+            "program_count": 6,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "30 × 41,7 × 29,5 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmand",
+                "Crispplaat",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.5,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 79.95,
-        "price_last_checked": "2026-07-31",
+        "price": 249.99,
+        "price_last_checked": "2026-12-11",
         "currency": "EUR",
         "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fmaison-kitchen-airfryer-heteluchtfriteuse-pfas-vrij-1850w-8l-inhoud-80-c-tot-200-c-zwart%2F9300000198145387%2F&name=Maison%20%26%20Kitchen%20Airfryer%20-%20Heteluchtfriteuse%20-%20PFAS-vrij%20-%201800W%20-%208L%20Inhoud%20-%2080%C2%BAC...",
-        "retailer_url": "https://www.bol.com/nl/nl/p/maison-kitchen-airfryer-heteluchtfriteuse-pfas-vrij-1850w-8l-inhoud-80-c-tot-200-c-zwart/9300000198145387/",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fcosori-iconic-single-rvs-airfryer-6-2l-inhoud-keramische-anti-aanbaklaag-met-app-ondersteuning%2F9300000260327442%2F&name=Cosori%20Iconic%20Single%20-%20RVS%20airfryer%20-%206.2L%20inhoud%20-%20Keramische%20anti%20aanbaklaag%20-%20met...",
+        "retailer_url": (
+            "https://www.bol.com/nl/nl/p/"
+            "cosori-iconic-single-rvs-airfryer-6-2l-inhoud-"
+            "keramische-anti-aanbaklaag-met-app-ondersteuning/"
+            "9300000260327442/"
+        ),
         "official_url": (
-            "https://www.maisonandkitchen.nl/products/"
-            "airfryer-8l-pfas-vrij"
+            "https://cosorishop.nl/home/"
+            "xl-airfryer-iconic-single-rvs.html"
         ),
-        "availability_label": "",
-        "price_range": "€€",
-        "verdict": (
-            "Een voordelige 8-literairfryer met 1800 watt, maar met "
-            "minder uitgebreide productspecificaties dan de bekende merken."
-        ),
-        "award": None,
-    },
-    "ninja_crispi_pro_xl_5_7l": {
-        "slug": "ninja-crispi-pro-xl-5-7l",
-        "name": "Ninja CRISPi Pro XL 7-in-1 Airfryer",
-        "brand": "Ninja",
-        "material": (
-            "CleanCrisp glazen bereidingsschalen met crispplaten"
-        ),
-        "features": [
-            "Glazen schalen van 5,7 en 2,3 liter",
-            "PFAS-vrije glazen bereidingsschalen",
-            "2050 watt",
-            "7 functies",
-            "Max Crisp",
-            "Air Fry",
-            "Bake",
-            "Prove",
-            "Roast",
-            "Dehydrate",
-            "Re-crisp",
-            "Temperatuur instelbaar tot 230 °C",
-            "Vaatwasserbestendige glazen schalen",
-            "Afneembare modulaire basis",
-            "Afsluitdeksels voor beide schalen",
-        ],
-        "image": "airfryer-ninja-crispi-pro-xl-5-7l-marineblauw.webp",
-        "image_path": "images/products/airfryers",
-        "variants": [
-            {
-                "name": "Asgrijs",
-                "image": (
-                    "airfryer-ninja-crispi-pro-xl-5-7l-asgrijs.webp"
-                ),
-                "hex": "#808080",
-                "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy%2F9300000271107787%2F&name=Ninja%20CRISPi%20PRO%20XL%20Glazen%20Airfryer%20met%207%20kookfuncties%20-%20Airfryen%2C%20Bakken%2C%20Braden%2C...",
-                "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy/9300000271107787/",
-                "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---asgrijs/AS101EUGY.html?dwvar_AS101EUGY_color=5B6A69",
-                "price": 249.00,
-                "price_last_checked": "2026-08-18",
-            },
-            {
-                "name": "Marineblauw",
-                "image": (
-                    "airfryer-ninja-crispi-pro-xl-5-7l-marineblauw.webp"
-                ),
-                "hex": "#000000",
-                "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-cyberspace-as101eucy%2F9300000269998069%2F&name=Ninja%20CRISPi%20PRO%20XL%20Glazen%20Airfryer%20met%207%20kookfuncties%20-%20Airfryen%2C%20Bakken%2C%20Braden%2C...",
-                "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-cyberspace-as101eucy/9300000269998069/",
-                "official_url": (
-                    "https://ninjakitchen.nl/product/"
-                    "ninja-crispi-pro-xl-7-in-1-glazen-airfryer-"
-                    "marineblauw-zidAS101EUCY"
-                ),
-                "price": 219.00,
-                "price_last_checked": "2026-08-18",
-            },
-            {
-                "name": "Gebroken Wit",
-                "image": (
-                    "airfryer-ninja-crispi-pro-xl-5-7l-gebroken-wit.webp"
-                ),
-                "hex": "#ECE9DF",
-                "affiliate_url": "",
-                "retailer_url": "",
-                "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---gebroken-wit/AS101EULG.html?dwvar_AS101EULG_color=bebfbd",
-                "price": 249.00,
-                "price_last_checked": "2026-08-18",
-            },
-            {
-                "name": "Rose",
-                "image": (
-                    "airfryer-ninja-crispi-pro-xl-5-7l-rose.webp"
-                ),
-                "hex": "#FDDDE6",
-                "affiliate_url": "",
-                "retailer_url": "",
-                "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---rose/AS101EURS.html?dwvar_AS101EURS_color=e4bdbf",
-                "price": 249.00,
-                "price_last_checked": "2026-08-18",
-            },
-        ],
-        "description": (
-            "Modulaire glazen airfryer met een ruime schaal van 5,7 liter, "
-            "een kleinere schaal van 2,3 liter, 2050 watt vermogen en "
-            "zeven kookfuncties."
-        ),
-        "pros": [
-            "Ruime glazen hoofdschaal van 5,7 liter",
-            "Zeven functies en temperatuurregeling tot 230 °C",
-            "Extra glazen schaal van 2,3 liter meegeleverd",
-        ],
-        "cons": [
-            "Hoge aanschafprijs",
-            "Zwaarder en duurder dan de standaard CRISPi 4-in-1",
-            "Geen twee onafhankelijk werkende bakzones",
-        ],
-        "rating": 4.7,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 249.00,
-        "price_last_checked": "2026-08-18",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy%2F9300000271107787%2F&name=Ninja%20CRISPi%20PRO%20XL%20Glazen%20Airfryer%20met%207%20kookfuncties%20-%20Airfryen%2C%20Bakken%2C%20Braden%2C...",
-        "retailer_url": "https://www.bol.com/nl/nl/p/ninja-crispi-pro-7-in-1-glazen-airfryer-met-7-functies-airfryen-bakken-braden-rijzen-drogen-max-crisp-en-opnieuw-krokant-maken-2-3-liter-en-5-7-liter-glazen-schaal-pfas-vrij-koken-grijsgroen-as101eugy/9300000271107787/",
-        "official_url": "https://www.sharkninja.nl/ninja-crispi-pro---7-in-1-airfryer-met-glazen-vershoudschalen---asgrijs/AS101EUGY.html?dwvar_AS101EUGY_color=5B6A69",
         "availability_label": "",
         "price_range": "€€€€",
         "verdict": (
-            "Een veelzijdige premium airfryer voor wie een ruime glazen "
-            "bereidingsschaal wil combineren met zeven functies en een "
-            "maximale temperatuur van 230 °C."
+            "Onze premium keuze voor wie waarde hecht aan goede "
+            "bakprestaties, een nauwkeurige temperatuurregeling "
+            "en een degelijke constructie. Het brede temperatuurbereik "
+            "en de uitgebreide regelmogelijkheden maken deze airfryer "
+            "geschikt voor uiteenlopende bereidingen."
         ),
-        "award": "🫙 Beste glazen keuze",
+        "award": "💎 Premium keuze",
     },
 
-# DUAL-LADE PFAS-VRIJE AIRFRYERS
-    "inventum_gf800hld_dual_8l": {
-        "slug": "inventum-gf800hld-dual-8l",
-        "name": "Inventum GF800HLD Dual Airfryer – 2 x 4 L",
-        "brand": "Inventum",
+    "russell_hobbs_satisfry_27630_56_8_3l": {
+        "slug": "russell-hobbs-satisfry-27630-56-8-3l",
+        "name": "Russell Hobbs Satisfry Airfryer – 8,3 L",
+        "brand": "Russell Hobbs",
         "material": (
-            "Twee frituurmanden met PFAS-vrije antiaanbaklaag"
+            "Frituurmand en crispplaat met "
+            "PFAS-vrije keramische antiaanbaklaag"
         ),
         "features": [
-            "2 x 4 liter",
-            "1700 watt",
-            "8 automatische programma’s",
-            "Dual Cook-functie",
-            "Synchronisatie van de eindtijd",
-            "Warmhoudfunctie",
-            "Opwarmfunctie",
-            "Droogfunctie",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Vaatwasserbestendige onderdelen",
-        ],
-        "image": "airfryer-inventum-gf800hld-dual-8l.webp",
-        "image_path": "images/products/airfryers",
-        "description": (
-            "Dual-lade-airfryer met twee manden van elk 4 liter, "
-            "acht programma’s, synchronisatiefunctie en PFAS-vrije "
-            "antiaanbaklaag."
-        ),
-        "pros": [
-            "Dual Cook en synchronisatie van de eindtijd",
-            "Acht programma’s plus warmhoud-, opwarm- en droogfunctie",
-            "Vaatwasserbestendige onderdelen",
-        ],
-        "cons": [
-            "Keramische samenstelling van de antiaanbaklaag niet bevestigd",
-            "Met circa 38 cm breed en 39 cm diep vraagt hij voldoende ruimte",
-        ],
-        "rating": 4.6,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 89.99,
-        "price_last_checked": "2026-08-07",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Finventum-gf800hld-dubbele-airfryer-heteluchtfriteuse-inhoud-2-x-4-liter-zwart-rvs%2F9300000118712931%2F&name=Inventum%20Dubbele%20Airfryer%20GF800HLD%20-%20Hetelucht%20friteuse%20-%202%20x%204%20liter%20-%20PFAS%20vrij%20-%20RVS",
-        "retailer_url": (
-            "https://www.bol.com/nl/nl/p/"
-            "inventum-gf800hld-dubbele-airfryer-heteluchtfriteuse-"
-            "inhoud-2-x-4-liter-zwart-rvs/9300000118712931/"
-        ),
-        "official_url": (
-            "https://www.inventum.eu/kleine-keukenapparaten/"
-            "airfryers/gf800hld/"
-        ),
-        "availability_label": "",
-        "price_range": "€€",
-        "verdict": (
-            "Onze beste allround keuze door Dual Cook, synchronisatie, "
-            "acht programma’s en vaatwasserbestendige onderdelen."
-        ),
-        "award": "🏆 Beste keuze",
-    },
-    
-    "bourgini_duo_8l": {
-        "slug": "bourgini-duo-airfryer-8l",
-        "name": "Bourgini Duo Airfryer – 2 x 4 L",
-        "brand": "Bourgini",
-        "material": (
-            "Twee frituurmanden met PFAS-vrije keramische antiaanbaklaag"
-        ),
-        "features": [
-            "2 x 4 liter",
-            "2600 watt",
-            "Twee afzonderlijke bakzones",
+            "8,3 liter",
+            "1800 watt",
+            "Temperatuur instelbaar van 40 tot 200 °C",
+            "Temperatuurinstelling in stappen van 5 °C",
+            "9 automatische programma’s",
             "Digitaal touchscreen",
-            "Instelbare temperatuur",
-            "Timerfunctie",
-            "Los verkrijgbare manden en bakrekken",
+            "Schudherinnering bij geselecteerde programma’s",
+            "Uitneembare crispplaat",
+            "Vaatwasserbestendige frituurmand en crispplaat "
+            "(handwas aanbevolen)",
         ],
-        "image": "airfryer-bourgini-duo-8l.webp",
+        "image": "airfryer-russell-hobbs-satisfry-27630-56-8-3l.webp",
         "image_path": "images/products/airfryers",
         "description": (
-            "Dual-lade-airfryer met twee manden van elk 4 liter, "
-            "PFAS-vrije keramische antiaanbaklaag en digitaal touchscreen."
+            "Airfryer met een inhoud van 8,3 liter, "
+            "een uitneembare crispplaat, negen automatische programma’s "
+            "en handmatige temperatuurregeling."
         ),
         "pros": [
-            "Twee afzonderlijke manden van elk 4 liter",
-            "Vervangende manden en bakrekken zijn afzonderlijk verkrijgbaar",
+            "Ruime frituurmand van 8,3 liter",
+            "Goede bakresultaten bij vlees en gevogelte "
+            "volgens onafhankelijk onderzoek",
+            "Temperatuur instelbaar vanaf 40 °C in stappen van 5 °C",
+            "Lage aanschafprijs voor een airfryer van deze capaciteit",
         ],
         "cons": [
-            "Minder automatische programma’s gedocumenteerd dan bij alternatieven",
-            "Met circa 40 cm breed en 38 cm diep relatief groot",
+            "Selectie van automatische programma’s is minder intuïtief",
+            "Bij sommige automatische programma’s is handmatige "
+            "aanpassing van de bereidingstijd wenselijk",
         ],
-        "rating": 4.3,
+        "comparison": {
+            "capacity": "8,3 L",
+            "container": "PFAS-vrije keramische antiaanbaklaag",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 1800,
+            "temperature_range": "40–200 °C",
+            "program_count": 9,
+            "zone_layout": "",
+            "zone_functions": "",
+            "dimensions": "Ca. 32,4 × 40,6 × 32,3 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmand (handwas aanbevolen)",
+                "Crispplaat (handwas aanbevolen)",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.0,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 105.00,
-        "price_last_checked": "2026-08-07",
+        "price": 74.99,
+        "price_last_checked": "2026-12-10",
         "currency": "EUR",
         "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fbourgini-duo-heteluchtfriteuse-2-x-4-0l-pfas-vrij-airfryer-xxl-2-laden-met-synchronisatie-functie-touchscreen-8l-2600w-zwart%2F9300000237172411%2F&name=Bourgini%20Duo%20Heteluchtfriteuse%20-%20Airfryer%20XXL%20-%202%20laden%20-%208.0L%20-%20PFAS%20vrij",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Frussell-hobbs-satisfry-8-3l-airfryer-heteluchtfriteuse-27630-56%2F9300000225185662%2F&name=Russell%20Hobbs%20Satisfry%208.3L%20Airfryer%20-%20Heteluchtfriteuse%20-%209%20kookfuncties%20-%2027630-56",
         "retailer_url": (
             "https://www.bol.com/nl/nl/p/"
-            "bourgini-duo-heteluchtfriteuse-2-x-4-0l-pfas-vrij-"
-            "airfryer-xxl-2-laden-met-synchronisatie-functie-"
-            "touchscreen-8l-2600w-zwart/9300000237172411/"
+            "russell-hobbs-satisfry-8-3l-airfryer-heteluchtfriteuse-27630-56/"
+            "9300000225185662/"
         ),
         "official_url": (
-            "https://bourgini.com/shop/airfryers/"
-            "duo-airfryer-8-0l-2x-4-0l-zwart/"
+            "https://nl.russellhobbs.com/product/"
+            "satisfry-airfryer-8.3l-27630-56"
         ),
         "availability_label": "",
         "price_range": "€",
         "verdict": (
-            "Onze budgetkeuze door de twee keramisch gecoate manden, "
-            "2600 watt en de beschikbare reserveonderdelen."
+            "Een ruime airfryer met goede bakprestaties bij vlees "
+            "en gevogelte en een aantrekkelijke prijs-kwaliteitverhouding. "
+            "De grote frituurmand maakt hem geschikt voor grotere "
+            "porties, al vragen sommige automatische programma’s "
+            "om handmatige aanpassing."
         ),
-        "award": "💰 Budget keuze",
+        "award": None,
     },
-    
-    "greenpan_bistro_dual_8l": {
-        "slug": "greenpan-bistro-dual-zone-8l",
-        "name": "GreenPan Bistro Dual Zone Airfryer – 2 x 4 L",
-        "brand": "GreenPan",
+
+
+# DUAL-ZONE PFAS-VRIJE AIRFRYERS
+    "russell_hobbs_satisfry_dual_27680_56_9l": {
+        "slug": "russell-hobbs-satisfry-dual-basket-27680-56-9l",
+        "name": "Russell Hobbs Satisfry Dual Basket Airfryer – 2 x 4,5 L",
+        "brand": "Russell Hobbs",
         "material": (
-            "Twee frituurmanden met PFAS-vrije keramische antiaanbaklaag"
+            "Frituurmanden van aluminiumgecoat staal met "
+            "PFAS-vrije siliconen antiaanbaklaag en crispplaten "
+            "van aluminiumgecoat staal met PFAS-vrije "
+            "tweelaagse keramische antiaanbaklaag"
         ),
         "features": [
-            "2 x 4 liter",
-            "3000 watt",
-            "Twee afzonderlijk instelbare bakzones",
-            "Sync Air-synchronisatiefunctie",
-            "Glazen kijkvenster in beide manden",
-            "Digitaal led-touchscreen",
-            "Temperatuur instelbaar van 80 tot 200 °C",
-            "Timer tot 60 minuten",
-            "Automatische uitschakeling bij verwijderen van een mand",
-            "Oververhittingsbeveiliging",
+            "2 x 4,5 liter",
+            "2800 watt",
+            "Temperatuur instelbaar van 40 tot 200 °C",
+            "9 automatische programma’s",
+            "Twee afzonderlijk instelbare kookzones",
+            "Synchronisatie van de eindtijd",
+            "Instellingen van beide kookzones gelijkzetten",
+            "Warmhoudfunctie",
+            "Uitgestelde start",
+            "Schudherinnering bij geselecteerde programma’s",
+            "Digitaal touchscreen",
+            "Vaatwasserbestendige frituurmanden en crispplaten (handwas aanbevolen)",
         ],
-        "image": "airfryer-greenpan-bistro-dual-8l.webp",
+        "image": "airfryer-russell-hobbs-satisfry-dual-27680-56-9l.webp",
         "image_path": "images/products/airfryers",
         "description": (
-            "Dual-zoneairfryer met twee manden van elk 4 liter, "
-            "PFAS-vrije keramische antiaanbaklaag, Sync Air en "
-            "twee glazen kijkvensters."
+            "Dual-zoneairfryer met twee frituurmanden van elk "
+            "4,5 liter, negen automatische programma’s "
+            "en afzonderlijk instelbare kookzones."
         ),
         "pros": [
-            "Glazen kijkvenster in beide manden",
-            "Hoog vermogen van 3000 watt",
-            "Sync Air en afzonderlijk instelbare bakzones",
+            "Goede bakresultaten bij vlees en gevogelte "
+            "volgens onafhankelijk onderzoek",
+            "Temperatuur instelbaar vanaf 40 °C",
+            "Afzonderlijke warmhoudfunctie en uitgestelde start",
+            "Frituurmanden en crispplaten zijn eenvoudig te reinigen",
+            "Goede prijs-kwaliteitverhouding",
         ],
         "cons": [
-            "Relatief hogere aanschafprijs",
-            "Met circa 42 cm breed een van de grootste modellen",
-        ],
-        "rating": 4.7,
+            "Bij een onafhankelijke test bleef één kookzone bij "
+            "gelijktijdige bereiding onder de ingestelde temperatuur",
+            "Met circa 44 cm breed en 39 cm diep "
+            "relatief grote behuizing",
+         ],
+        "comparison": {
+            "capacity": "2 × 4,5 L (9 L)",
+            "container": "Aluminiumgecoat staal met PFAS-vrije siliconen antiaanbaklaag",
+            "crisp_plate": "Aluminiumgecoat staal met PFAS-vrije tweelaagse keramische antiaanbaklaag",
+            "power_w": 2800,
+            "temperature_range": "40–200 °C",
+            "program_count": 9,
+            "zone_layout": "Twee manden naast elkaar",
+            "zone_functions": "Synchronisatie eindtijd en instellingen gelijkzetten",
+            "dimensions": "Ca. 44,1 × 39 × 31,3 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmanden (handwas aanbevolen)",
+                "Crispplaten (handwas aanbevolen)",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.0,
         "rating_count": None,
         "rating_source": "editorial",
-        "price": 129.99,
-        "price_last_checked": "2026-08-07",
+        "price": 152.14,
+        "price_last_checked": "2026-12-10",
         "currency": "EUR",
         "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fgreenpan-bistro-dubbele-airfryer-4l-4l-9-programma-s-zwart-pfas-vrij%2F9300000157443810%2F&name=GreenPan%20Bistro%20Dual%20Zone%20Airfryer%20-%204L%2B4L%20-%209%20programma%27s%20-%20PFAS-vrij",
+        "affiliate_url": "",
         "retailer_url": (
-            "https://www.bol.com/nl/nl/p/"
-            "greenpan-bistro-dubbele-airfryer-4l-4l-"
-            "9-programma-s-zwart-pfas-vrij/9300000157443810/"
+            "https://www.wehkamp.nl/"
+            "russell-hobbs-satisfry-9l-dual-basket-airfryer-"
+            "heteluchtfriteuse-27680-56-17400024/"
         ),
         "official_url": (
-            "https://greenpan.be/products/"
-            "bistro-dual-zone-airfryer"
+            "https://nl.russellhobbs.com/product/"
+            "satisfry-dual-basket-9l"
         ),
         "availability_label": "",
-        "price_range": "€€€",
+        "price_range": "€€",
         "verdict": (
-            "Onze premiumkeuze door de twee kijkvensters, Sync Air, "
-            "3000 watt en de uitgebreide veiligheidsfuncties."
-        ),
-        "award": "💎 Premium keuze",
-    },
-    
-    "wartmann_wm2511af_11l": {
-        "slug": "wartmann-wm2511af-dual-11l",
-        "name": "Wartmann WM-2511 AF Dual Airfryer – 2 x 5,5 L",
-        "brand": "Wartmann",
-        "material": (
-            "Twee frituurmanden met PFAS-vrije keramische antiaanbaklaag"
-        ),
-        "features": [
-            "2 x 5,5 liter",
-            "2850 watt",
-            "Infraroodverwarming",
-            "8 automatische programma’s",
-            "Synchronisatiefunctie",
-            "Voorverwarmfunctie",
-            "Ontdooifunctie",
-            "Droogfunctie",
-            "Temperatuur instelbaar van 40 tot 200 °C",
-            "Metalen behuizing",
-        ],
-        "image": "airfryer-wartmann-wm2511af-11l.webp",
-        "image_path": "images/products/airfryers",
-        "description": (
-            "Dual-lade-airfryer met twee manden van elk 5,5 liter, "
-            "infraroodverwarming, acht programma’s en een metalen behuizing."
-        ),
-        "pros": [
-            "Grootste totale inhoud van de selectie met 11 liter",
-            "Infraroodverwarming en acht automatische programma’s",
-            "Voorverwarm-, ontdooi- en droogfunctie",
-        ],
-        "cons": [
-            "Met circa 8,5 kg zwaar om regelmatig te verplaatsen",
-            "Hoge aanschafprijs",
-            "Grote behuizing vraagt veel aanrechtruimte",
-        ],
-        "rating": 4.5,
-        "rating_count": None,
-        "rating_source": "editorial",
-        "price": 195.00,
-        "price_last_checked": "2026-08-07",
-        "currency": "EUR",
-        "availability": "InStock",
-        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdubbele-airfryer-xxl-11l-pfas-vrije-heteluchtfriteuse-infrarood-dual-zone-2-x-5-5l-40-200-c-8-kookprogramma-s-2850w-wm-2511-af-zwart%2F9300000264941766%2F&name=Dubbele%20Airfryer%20XXL%2011L%20-%20PFAS-vrije%20Heteluchtfriteuse%20-%20Infrarood%20-%20Dual%20Zone%20-%202%20x...",
-        "retailer_url": (
-            "https://www.bol.com/nl/nl/p/"
-            "dubbele-airfryer-xxl-11l-pfas-vrije-heteluchtfriteuse-"
-            "infrarood-dual-zone-2-x-5-5l-40-200-c-"
-            "8-kookprogramma-s-2850w-wm-2511-af-zwart/"
-            "9300000264941766/"
-        ),
-        "official_url": "",
-        "availability_label": "",
-        "price_range": "€€€€",
-        "verdict": (
-            "De ruimste keuze met twee manden van 5,5 liter, "
-            "infraroodverwarming en functies voor drogen en ontdooien."
+            "Een veelzijdige dual-zoneairfryer met twee kookzones "
+            "van elk 4,5 liter en een goede prijs-kwaliteitverhouding. "
+            "De warmhoudfunctie en uitgebreide instellingen bieden "
+            "flexibiliteit, al is de temperatuurnauwkeurigheid bij "
+            "gelijktijdige bereiding een aandachtspunt."
         ),
         "award": None,
     },
@@ -1128,19 +986,20 @@ PRODUCTS = {
         "name": "Ninja CRISPi DualZone Glazen Airfryer – 2 x 3,8 L",
         "brand": "Ninja",
         "material": (
-            "Twee PFAS- en PTFE-vrije CleanCrisp glazen kookschalen"
+            "Ongecoate glazen bereidingsschalen en stalen crispplaten met PFAS-vrije keramische antiaanbaklaag."
         ),
         "features": [
-            "2 x 3,8 liter",
-            "2860 watt",
-            "8 kookfuncties",
+            "2 × 3,8 liter (7,6 liter totaal)",
+            "Twee glazen bereidingsschalen naast elkaar",
+            "Ongecoate glazen schalen en stalen crispplaten met PFAS-vrije keramische antiaanbaklaag",
+            "2460 watt nominaal vermogen (2860 watt piekvermogen)",
+            "Temperatuur instelbaar afhankelijk van de kookfunctie; tot 240 °C in één zone",
+            "8 kookfuncties per zone",
             "Twee afzonderlijk instelbare kookzones",
-            "Smart Finish-synchronisatiefunctie",
-            "Match Cook-functie",
-            "Glazen kookschalen met goed zicht op het bereidingsproces",
-            "Meegeleverde deksels voor bewaren in koelkast of vriezer",
-            "Verwijderbare crispplaten",
-            "Vaatwasserbestendige glazen schalen, deksels en crispplaten",
+            "Synchronisatie van de eindtijd",
+            "Instellingen van beide kookzones gelijkzetten (afhankelijk van de functie)",
+            "Twee bewaardeksels en twee uitneembare crispplaten",
+            "Glazen schalen, crispplaten en deksels vaatwasserbestendig",
         ],
         "image": "airfryer-ninja-crispi-dualzone-7-6l-wit.webp",
         "image_path": "images/products/airfryers",
@@ -1183,21 +1042,36 @@ PRODUCTS = {
             },
             ],
         "description": (
-            "Dual-zoneairfryer met twee glazen kookschalen van elk 3,8 liter, "
-            "acht kookfuncties, Smart Finish en PFAS- en PTFE-vrij "
-            "CleanCrisp-glaswerk."
+            "Dual-zoneairfryer met twee glazen bereidingsschalen van elk 3,8 liter en stalen crispplaten met keramische antiaanbaklaag. Beide kookzones zijn afzonderlijk instelbaar."
         ),
         "pros": [
-            "Twee transparante glazen kookschalen zonder PFAS en PTFE",
-            "Smart Finish en Match Cook voor flexibel koken met twee zones",
-            "Acht kookfuncties, waaronder airfryen, bakken, braden en drogen",
-            "Glazen schalen zijn ook geschikt voor serveren en bewaren",
+            "Goed zicht op beide bereidingen door de glazen schalen",
+            "Bereiden, serveren en bewaren in dezelfde schaal",
+            "Acht kookfuncties per zone, waaronder drogen, warmhouden en deeg laten rijzen",
         ],
         "cons": [
-            "Met circa €330 aanzienlijk duurder dan de meeste dual-zoneairfryers",
+            "Relatief hoge aanschafprijs",
             "Met circa 14 kg relatief zwaar om regelmatig te verplaatsen",
+            "De stand van 240 °C is slechts in één kookzone tegelijk te gebruiken",
         ],
-        "rating": 4.7,
+        "comparison": {
+            "capacity": "2 × 3,8 L (7,6 L)",
+            "container": "Ongecoat glas",
+            "crisp_plate": "Staal met PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 2460,
+            "temperature_range": "20–240 °C (functieafhankelijk; 240 °C in één zone)",
+            "program_count": 8,
+            "zone_layout": "Twee glazen schalen naast elkaar",
+            "zone_functions": "Synchronisatie eindtijd en instellingen gelijkzetten (functieafhankelijk)",
+            "dimensions": "Niet eenduidig vermeld",
+            "dishwasher_safe_parts": [
+                "Glazen schalen",
+                "Crispplaten",
+                "Deksels",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.0,
         "rating_count": None,
         "rating_source": "editorial",
         "price": 329.99,
@@ -1218,9 +1092,93 @@ PRODUCTS = {
         "availability_label": "",
         "price_range": "€€€€",
         "verdict": (
-            "Een innovatieve premiumkeuze met twee transparante glazen "
-            "kookschalen, acht functies en DualZone-technologie, maar tegen "
-            "een duidelijk hogere prijs dan conventionele dual-zoneairfryers."
+            "Een dual-zoneairfryer voor wie twee gerechten tegelijk wil bereiden in glazen schalen die ook geschikt zijn voor serveren en bewaren. De veelzijdige functies staan tegenover een hoge aanschafprijs en relatief zwaar ontwerp."
+        ),
+        "award": None,
+    },
+
+    "ninja_dz400eu_9_5l": {
+        "slug": "ninja-dz400eu-dual-zone-airfryer-9-5l",
+        "name": "Ninja Dual Zone DZ400EU Airfryer – 2 x 4,75 L",
+        "brand": "Ninja",
+        "material": (
+            "Stalen frituurmanden en crispplaten met "
+            "PFAS-vrije keramische antiaanbaklaag"
+        ),
+        "features": [
+            "2 x 4,75 liter",
+            "2470 watt",
+            "Temperatuur instelbaar van 40 tot 240 °C, afhankelijk van de kookfunctie",
+            "6 kookfuncties",
+            "Twee afzonderlijk instelbare kookzones",
+            "Synchronisatie van de eindtijd",
+            "Instellingen van beide kookzones gelijkzetten",
+            "Digitaal display met draaiknop",
+            "Vaatwasserbestendige frituurmanden en crispplaten; handwas van de manden aanbevolen",
+        ],
+        "image": "airfryer-ninja-dz400eu-9-5l.webp",
+        "image_path": "images/products/airfryers",
+        "description": (
+            "Dual-zoneairfryer met twee frituurmanden van elk "
+            "4,75 liter, afzonderlijk instelbare kookzones "
+            "en zes kookfuncties."
+        ),
+        "pros": [
+            "Ruime capaciteit van 4,75 liter per kookzone",
+            "Temperatuurbereik van 40 tot 240 °C, "
+            "afhankelijk van de kookfunctie",
+            "Goede warmteverdeling volgens onafhankelijk onderzoek",
+            "Goede prijs-kwaliteitverhouding",
+        ],
+        "cons": [
+            "Wisselende bakresultaten bij friet en bakgerechten "
+            "in onafhankelijk onderzoek",
+            "Met circa 44 cm breed en 38 cm diep "
+            "relatief grote behuizing",
+            "Geen kijkvensters om de bereiding te volgen",
+        ],
+        "comparison": {
+            "capacity": "2 × 4,75 L (9,5 L)",
+            "container": "Staal met PFAS-vrije keramische antiaanbaklaag",
+            "crisp_plate": "Staal met PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 2470,
+            "temperature_range": "40–240 °C (functieafhankelijk)",
+            "program_count": 6,
+            "zone_layout": "Twee manden naast elkaar",
+            "zone_functions": "Synchronisatie eindtijd en instellingen gelijkzetten",
+            "dimensions": "Ca. 44 × 38 × 33 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmanden (handwas aanbevolen)",
+                "Crispplaten",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.0,
+        "rating_count": None,
+        "rating_source": "editorial",
+        "price": 139.00,
+        "price_last_checked": "2026-12-07",
+        "currency": "EUR",
+        "availability": "InStock",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fninja-dubbele-airfryer-xxl-9-5-liter-twee-kookvakken-2470-watt-dual-zone-technologie-dz400eu%2F9300000233139234%2F&name=Ninja%20Dubbele%20Airfryer%20XXL%20-%209.5%20L%20-%20Nieuw%202026%20Model%20-%2040%20tot%20240%20Graden%20-%202470%20W...",
+        "retailer_url": (
+            "https://www.sharkninja.nl/"
+            "ninja-dubbele-airfryer-xxl-95-liter-2025-model/"
+            "DZ400EU.html"
+        ),
+        "official_url": (
+            "https://www.sharkninja.nl/"
+            "ninja-dubbele-airfryer-xxl-95-liter-2025-model/"
+            "DZ400EU.html"
+        ),
+        "availability_label": "",
+        "price_range": "€€",
+        "verdict": (
+            "Een veelzijdige dual-zoneairfryer met twee ruime "
+            "kookzones, een breed temperatuurbereik en een goede "
+            "prijs-kwaliteitverhouding. Vooral geschikt voor grotere "
+            "huishoudens die verschillende gerechten gelijktijdig "
+            "willen bereiden."
         ),
         "award": None,
     },

@@ -777,7 +777,10 @@ def airfryers(request, fmt=None):
     hero_h1 = fmt_meta["h1"]
     products_h2 = content["products_section"]["h2"]
     comparison_title = content["products_section"]["comparison_title"]
-    conclusie = content["conclusies"].get(selected_format, {})
+    conclusie = content.get("conclusies", {}).get(selected_format, {})
+    price_guide = content.get("price_guide", {})
+    if "ranges_by_size" in price_guide:
+        price_guide["ranges"] = price_guide["ranges_by_size"].get(selected_format, [])
 
     faq_ld = _build_faq_ld(content["faq"]["items"])
     json_ld = _build_itemlist_ld(
@@ -805,7 +808,7 @@ def airfryers(request, fmt=None):
 
     return render(request, "airfryers.html", {
         "products": products,
-        "top_picks": _build_top_picks(products),
+        "quick_picks": build_quick_picks(products),
         "in_het_kort": _build_in_het_kort(products, content),
         "product_count": product_count,
         "content": content,

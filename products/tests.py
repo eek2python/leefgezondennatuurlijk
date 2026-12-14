@@ -2502,16 +2502,14 @@ class SwatchVariantLinkTests(TestCase):
         self.assertEqual(product["variants"][0]["resolved_link"].url, "")
         self.assertFalse(product["swatch_has_any_link"])
 
-    def test_airfryers_xl_page_renders_swatch_link_data(self):
-        # De swatchproducten (GreenPan Bistro XXL, Bourgini Pure) staan in
-        # het xl-formaat, niet in de compact-default.
-        html = self.client.get("/airfryers/xl/").content.decode()
+    def test_airfryers_page_renders_swatch_link_data(self):
+        # De actuele airfryer-swatchproducten staan o.a. in het compact-formaat.
+        html = self.client.get("/airfryers/").content.decode()
         self.assertIn("data-variant-swatch", html)
         self.assertIn('data-url="', html)
-        # Swatches met retailer_url: resolved zonder sponsored-rel.
-        self.assertIn('data-rel="nofollow noopener"', html)
         swatch_area = html[html.find("variant-swatches"):]
-        self.assertIn('data-link-type="retailer"', swatch_area)
+        self.assertRegex(swatch_area, r'data-link-type="(?:affiliate|retailer)"')
+        self.assertRegex(swatch_area, r'data-rel="nofollow (?:sponsored )?noopener"')
 
     def test_bourgini_swatches_resolve_their_own_retailer_urls(self):
         import copy

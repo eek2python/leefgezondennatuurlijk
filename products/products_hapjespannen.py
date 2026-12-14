@@ -752,6 +752,92 @@ PRODUCTS = {
         ),
     },
 
+    "gsw_titanium_granit_advanced_24": {
+        "slug": "gsw-titanium-granit-advanced-hapjespan-24-cm",
+        "name": "GSW Titanium Granit Advanced Hapjespan 24 cm",
+        "description": (
+            "Hapjespan van gegoten aluminium met een tweelaagse "
+            "keramische antiaanbaklaag en een circa 5 mm dikke bodem. "
+            "De pan heeft een inhoud van 2,5 liter en is voorzien "
+            "van een kunststof handgreep en extra hulpgreep."
+        ),
+        "brand": "GSW",
+        "diameter": 24,
+        "material": "Gegoten aluminium met keramische antiaanbaklaag",
+
+        "features": [
+            "PFAS-vrije tweelaagse keramische antiaanbaklaag",
+            "Ruwe oppervlaktestructuur van de antiaanbaklaag",
+            "Gegoten aluminium body",
+            "Circa 5 mm dikke inductiebodem",
+            "Inhoud van 2,5 liter",
+            "Geschikt voor alle warmtebronnen, inclusief inductie",
+            "Ovenbestendig tot 150 °C",
+            "Kunststof handgreep met zachte afwerking",
+            "Extra hulpgreep",
+            "Geen deksel inbegrepen",
+            "Vaatwasserbestendig, handwas aanbevolen",
+            "Gewicht van circa 1,08 kg",
+            "Randhoogte van 7,5 cm",
+        ],
+
+        "comparison_features": [
+            "Gegoten aluminium met circa 5 mm dikke bodem",
+            "Inhoud 2,5 liter",
+            "Ovenbestendig tot 150 °C",
+            "Geen deksel inbegrepen",
+        ],
+
+        "rating": 4.0,
+        "rating_count": None,
+        "rating_source": "Leef Natuurlijk & Gezond",
+
+        "price": 50.19,
+        "reference_price": 54.73,
+        "price_last_checked": "2026-12-07",
+        "currency": "EUR",
+
+        "availability": "InStock",
+        "availability_label": "Op voorraad",
+
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsautepan-geschikt-voor-alle-kookplaten-inclusief-inductie-gsw-titanium-granit-advanced-o-24-cm-massief-gegoten-aluminium-pfas-vrij-zwart%2F9300000288516529%2F&name=Saut%C3%A9pan%20-%20Geschikt%20voor%20alle%20kookplaten%2C%20inclusief%20inductie%20-%20GSW%20-%20TITANIUM%20GRANIT...",
+        "retailer_url": (
+            "https://www.bol.com/nl/nl/p/"
+            "sautepan-geschikt-voor-alle-kookplaten-inclusief-"
+            "inductie-gsw-titanium-granit-advanced-o-24-cm-"
+            "massief-gegoten-aluminium-pfas-vrij-zwart/"
+            "9300000288516529/"
+        ),
+        "official_url": "",
+
+        "award": None,
+        "price_range": "€€",
+
+        "image": "hapjespan-gsw-titanium-granit-advanced-24cm.webp",
+        "image_path": "images/products/hapjespannen",
+
+        "variants": [],
+
+        "pros": [
+            "Gunstige aanschafprijs voor een gegoten aluminium hapjespan",
+            "Extra hulpgreep maakt een gevulde pan makkelijker te verplaatsen",
+        ],
+
+        "cons": [
+            "Ovenbestendigheid beperkt tot 150 °C",
+            "Deksel niet inbegrepen",
+        ],
+
+            "verdict": (
+                "Een aantrekkelijk geprijsde keramische hapjespan met "
+                "een gegoten aluminium constructie en een circa 5 mm "
+                "dikke bodem. De extra hulpgreep is praktisch bij het "
+                "verplaatsen van een gevulde pan. De mogelijkheden voor "
+                "ovengebruik zijn beperkt en een deksel moet afzonderlijk "
+                "worden aangeschaft."
+        ),
+    },
+
     
 # 30 CM HAPJESPANNEN
     "greenpan_barcelona_pro_30": {

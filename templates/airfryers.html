@@ -31,6 +31,7 @@
 
 {% block content %}
 
+<div class="compact-quick-picks-page">
 {% include "partials/breadcrumbs.html" %}
 {% include "partials/affiliate_disclosure.html" %}
 <p><a href="{% url 'keukenapparatuur' %}">Alle keukenapparatuur</a></p>
@@ -40,23 +41,25 @@
 
                 {% include "partials/airfryer_format_selector.html" %}
 
-                {% include "partials/top_picks.html" %}
+                {% include "partials/ceramic_quick_picks.html" %}
 
                 <section id="producten" class="products">
                         <header class="major">
                                 <h2 id="productlijst">{{ products_h2 }}</h2>
                         </header>
+                        {% if content.products_section.intro %}<p>{{ content.products_section.intro|safe }}</p>{% endif %}
                         <div class="product-list">
 
                         <section class="top10-section">
 {% for product in products %}
-{% include "partials/product_block.html" %}
+{% include "partials/product_block.html" with product=product product_card_anchor=True %}
 {% endfor %}
                         </section>
 
                         <!-- Vergelijkingstabel -->
-                        <section>
+                        <section id="vergelijking">
                         <h2>{{ comparison_title }}</h2>
+                        {% if content.products_section.comparison_intro %}<p>{{ content.products_section.comparison_intro|safe }}</p>{% endif %}
                         <div class="table-wrapper">
                         <table class="alt product-table">
                         <thead>
@@ -93,6 +96,7 @@
                         </table>
                         </div>
                         </section>
+                        </div>
                 </section>
 
                         {% if conclusie %}
@@ -104,43 +108,17 @@
                         </section>
                         {% endif %}
 
-                <details class="category-help" open>
-                <summary><h2>{{ content.why_choose.title }}</h2></summary>
-                <div class="category-help__content">
-                <p>{{ content.why_choose.intro|safe }}</p>
-                <ul>{% for bullet in content.why_choose.bullets %}<li>{{ bullet|safe }}</li>{% endfor %}</ul>
-                <p>{{ content.why_choose.outro|safe }}</p>
-                </div>
-                </details>
-                {% if content.size_guide %}
-                <details class="category-help" open>
-                <summary><h2>{{ content.size_guide.title }}</h2></summary>
-                <div class="category-help__content">
-                <p>{{ content.size_guide.intro|safe }}</p>
-                {% for sec in content.size_guide.sections %}
-                <h3>{{ sec.h3 }}</h3>
-                <ul>{% for item in sec.items %}<li>{{ item|safe }}</li>{% endfor %}</ul>
-                {% endfor %}
-                <p>{{ content.size_guide.outro|safe }}</p>
-                </div>
-                </details>
-                {% endif %}
-                {% include "partials/how_we_select.html" %}
-
-                        <section>
-                        <header class="major">
-                        <h2>{{ content.tips.title }}</h2>
-                        </header>
-                        <ul>
-                        {% for bullet in content.tips.bullets %}
-                        <li>{{ bullet|safe }}</li>
-                        {% endfor %}
-                        </ul>
-                        </section>
+                {% include "partials/category_information_section.html" with section=content.price_guide section_id="prijsniveaus" only %}
+                {% include "partials/category_information_section.html" with section=content.how_we_assess section_id="beoordelingsmethode" only %}
+                {% include "partials/category_information_section.html" with section=content.awards section_id="badges" only %}
+                {% include "partials/category_information_section.html" with section=content.size_guide section_id="maathulp" only %}
+                {% include "partials/category_information_section.html" with section=content.why_choose section_id="waarom-pfas-vrij" only %}
+                {% include "partials/category_information_section.html" with section=content.tips section_id="onderhoud" only %}
 
                         {% include "partials/faq_section.html" %}
 
 {% include "partials/handige_artikelen.html" %}
 {% include "partials/related_categories.html" with current_category='airfryers' %}
 {% include "partials/author_byline.html" %}
+</div>
 {% endblock %}
