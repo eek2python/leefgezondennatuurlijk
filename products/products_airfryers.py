@@ -483,6 +483,7 @@ PRODUCTS = {
             "Temperatuur instelbaar van 40 tot 200 °C",
             "9 automatische programma’s",
             "Digitaal touchscreen",
+            "PFAS-vrije keramische coating op de frituurmand en crispplaat",
             "Schudherinnering bij geselecteerde programma’s",
             "Uitneembare crispplaat",
             "Vaatwasserbestendige frituurmand en crispplaat "
@@ -503,8 +504,8 @@ PRODUCTS = {
         "cons": [],
         "comparison": {
             "capacity": "4,3 L",
-            "container": "Staal met PFAS-vrije antiaanbaklaag",
-            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "container": "Staal met keramische coating",
+            "crisp_plate": "Keramische coating",
             "power_w": 1300,
             "temperature_range": "40–200 °C",
             "program_count": 9,
@@ -889,6 +890,82 @@ PRODUCTS = {
         "award": None,
     },
 
+    "domo_do551fr_duogrill_8l": {
+        "slug": "domo-do551fr-duogrill-8l",
+        "name": "DOMO DO551FR DuoGrill Airfryer – 8 L",
+        "brand": "DOMO",
+        "material": (
+            "Frituurmand en bakrooster van gealuminiseerd koudgewalst staal "
+            "met een PFAS-vrije keramische antiaanbaklaag."
+        ),
+        "features": [
+            "8 liter",
+            "Eén kookzone met kijkvenster, binnenverlichting en boven- en onderverwarming",
+            "Frituurmand en bakrooster van gealuminiseerd staal met PFAS-vrije keramische antiaanbaklaag",
+            "2800 watt",
+            "Temperatuur instelbaar van 80 tot 200 °C in stappen van 5 °C",
+            "Timer van 1 tot 60 minuten",
+            "8 automatische programma’s",
+            "Digitaal aanraakscherm",
+            "Uitneembare frituurmand en bakrooster; handwas aanbevolen",
+            "Afmetingen (b × d × h): 29,8 × 40,5 × 30,5 cm",
+        ],
+        "comparison": {
+            "capacity": "8 L",
+            "container": "Gealuminiseerd staal met PFAS-vrije keramische antiaanbaklaag",
+            "crisp_plate": "Gealuminiseerd staal met PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 2800,
+            "temperature_range": "80–200 °C",
+            "program_count": 8,
+            "zone_functions": "",
+            "dishwasher_safe_parts": [
+                "Frituurmand (handwas aanbevolen)",
+                "Bakrooster (handwas aanbevolen)",
+            ],
+        },
+        "image": "airfryer-domo-do551fr-duogrill-8l.webp",
+        "image_path": "images/products/airfryers",
+        "description": (
+            "Airfryer met één keramisch gecoate frituurmand, kijkvenster "
+            "en uitneembaar bakrooster. Het toestel heeft boven- en "
+            "onderverwarming en binnenverlichting."
+        ),
+        "pros": [
+            "Twee verwarmingselementen voor verwarming van boven- en onderzijde",
+            "Kijkvenster met binnenverlichting om de bereiding te volgen zonder de mand te openen",
+        ],
+        "cons": [
+            "Handwas aanbevolen vanwege mogelijke vochtplekken tussen de wanden van het kijkvenster",
+            "Geen vervangende frituurmand of bakrooster verkrijgbaar",
+        ],
+        "rating": 3.5,
+        "rating_count": None,
+        "rating_source": "editorial",
+        "price": 109.95,
+        "price_last_checked": "2026-12-17",
+        "currency": "EUR",
+        "availability": "InStock",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdomo-do551fr-heteluchtfriteuse-duogrill-airfryer-met-kijkvenster-dual-heating-8-programma-s-8-l-2-kg-friet-zwart%2F9300000270016763%2F&name=DOMO%20DO551FR%20Heteluchtfriteuse%20%E2%80%9CDuoGrill%E2%80%9D%20-%20Airfryer%20met%20Kijkvenster%20-%20Dual%20Heating%20-...",
+        "retailer_url": (
+            "https://www.domo-elektro.be/nl/"
+            "do551fr-domo-airfryer-met-kijkvenster-duogrill-8-l-2800-w"
+        ),
+        "official_url": (
+            "https://www.domo-elektro.be/nl/"
+            "do551fr-domo-airfryer-met-kijkvenster-duogrill-8-l-2800-w"
+        ),
+        "availability_label": "",
+        "price_range": "€€",
+        "verdict": (
+            "Een passende keuze voor wie grotere porties in één frituurmand "
+            "wil bereiden en de bereiding via een kijkvenster wil volgen. "
+            "De boven- en onderverwarming maakt het toestel interessant voor "
+            "uiteenlopende bereidingen, maar handwas wordt aanbevolen en "
+            "vervangende bereidingsonderdelen zijn momenteel niet verkrijgbaar."
+        ),
+        "award": None,
+    },
+
 
 # DUAL-ZONE PFAS-VRIJE AIRFRYERS
     "russell_hobbs_satisfry_dual_27680_56_9l": {
@@ -1179,6 +1256,186 @@ PRODUCTS = {
             "prijs-kwaliteitverhouding. Vooral geschikt voor grotere "
             "huishoudens die verschillende gerechten gelijktijdig "
             "willen bereiden."
+        ),
+        "award": None,
+    },
+
+    "cosori_iconic_dual_8_6l": {
+        "slug": "cosori-iconic-dual-8-6l",
+        "name": "Cosori Iconic Dual RVS Airfryer – 2 x 4,3 L",
+        "brand": "Cosori",
+        "material": (
+            "Frituurmanden en crispplaten met PFAS-vrije keramische "
+            "antiaanbaklaag en een roestvrijstalen behuizing"
+        ),
+        "features": [
+            "2 x 4,3 liter",
+            "Twee afzonderlijk instelbare kookzones",
+            "Roestvrijstalen behuizing",
+            "Frituurmanden en crispplaten met PFAS-vrije "
+            "keramische antiaanbaklaag",
+            "2700 watt",
+            "Temperatuur instelbaar van 30 tot 230 °C, "
+            "afhankelijk van de kookfunctie",
+            "Timer tot 24 uur, afhankelijk van de kookfunctie",
+            "7 kookfuncties: airfryen, braden, grillen, bakken, "
+            "opwarmen, drogen en deeg laten rijzen",
+            "Twee gelijkstroommotoren met vijf functieafhankelijke "
+            "ventilatorsnelheden",
+            "Synchronisatie van de eindtijd",
+            "Instellingen van beide kookzones gelijkzetten",
+            "Aanraakscherm van gehard glas",
+            "App-ondersteuning via wifi",
+            "Schudherinnering via de app",
+            "Frituurmanden met vergrendeling tegen onbedoeld openen",
+            "Vaatwasserbestendige frituurmanden en crispplaten "
+            "(handwas aanbevolen)",
+            "Afmetingen: 44 × 40,2 × 29,5 cm (b × d × h), "
+            "inclusief handgrepen",
+        ],
+        "image": "airfryer-cosori-iconic-dual-8-6l.webp",
+        "image_path": "images/products/airfryers",
+        "description": (
+            "Dual-zoneairfryer met twee frituurmanden van elk "
+            "4,3 liter, een roestvrijstalen behuizing en "
+            "keramisch gecoate bereidingsonderdelen. "
+            "Uitgevoerd met zeven kookfuncties en app-ondersteuning."
+        ),
+        "pros": [
+            "Goede en gelijkmatige bakresultaten in meerdere "
+            "onafhankelijke praktijktests",
+            "Nauwkeurige temperatuurregeling bij hoge temperaturen "
+            "volgens onafhankelijk onderzoek",
+            "Degelijke roestvrijstalen behuizing met een "
+            "bedieningspaneel van gehard glas",
+            "Breed temperatuurbereik van 30 tot 230 °C, "
+            "ook geschikt voor drogen en deeg laten rijzen",
+            "Frituurmanden met vergrendeling tegen onbedoeld openen",
+        ],
+        "cons": [
+            "Relatief hoge aanschafprijs",
+            "Schudherinnering uitsluitend beschikbaar via de app",
+        ],
+        "comparison": {
+            "capacity": "2 × 4,3 L (8,6 L)",
+            "container": "PFAS-vrije keramische antiaanbaklaag",
+            "crisp_plate": "PFAS-vrije keramische antiaanbaklaag",
+            "power_w": 2700,
+            "temperature_range": "30–230 °C",
+            "program_count": 7,
+            "zone_layout": "Twee manden naast elkaar",
+            "zone_functions": (
+                "Synchronisatie eindtijd en instellingen gelijkzetten"
+            ),
+            "dimensions": "44 × 40,2 × 29,5 cm",
+            "dishwasher_safe_parts": [
+                "Frituurmanden (handwas aanbevolen)",
+                "Crispplaten (handwas aanbevolen)",
+            ],
+            "spare_parts": "Niet bevestigd",
+        },
+        "rating": 4.5,
+        "rating_count": None,
+        "rating_source": "editorial",
+        "price": 369.99,
+        "price_last_checked": "2026-12-15",
+        "currency": "EUR",
+        "availability": "InStock",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fcosori-iconic-dual-airfryer-8-6l-dubbele-mand-heteluchtfriteuse-rvs-keramische-anti-aanbaklaag-met-app-ondersteuning-zilver%2F9300000332946209%2F&name=Cosori%20Iconic%20Dual%20Airfryer%20-%208%2C6L%20-%20Dubbele%20Mand%20-%20Heteluchtfriteuse%20-%20RVS%20-...",
+        "retailer_url": (
+            "https://cosorishop.nl/home/"
+            "cosori-iconic-dual-xxl-airfryer.html"
+        ),
+        "official_url": (
+            "https://cosorishop.nl/home/"
+            "cosori-iconic-dual-xxl-airfryer.html"
+        ),
+        "availability_label": "",
+        "price_range": "€€€€",
+        "verdict": (
+            "Een veelzijdige dual-zoneairfryer voor wie waarde "
+            "hecht aan goede bakprestaties, een nauwkeurige "
+            "temperatuurregeling en een degelijke constructie. "
+            "De uitgebreide functies en hoogwaardige afwerking "
+            "gaan wel gepaard met een relatief hoge aanschafprijs."
+        ),
+        "award": None,
+    },
+
+    "domo_do549fr_dual_10l": {
+        "slug": "domo-do549fr-dual-zone-10l",
+        "name": "DOMO DO549FR Double Fry Zone Airfryer – 10 L",
+        "brand": "DOMO",
+        "material": (
+            "Stalen frituurmanden en bakroosters met een "
+            "PFAS-vrije siliconen antiaanbaklaag."
+        ),
+        "features": [
+            "3,5 + 6,5 liter (10 liter totaal)",
+            "Twee verticaal geplaatste, afzonderlijk instelbare kookzones",
+            "Stalen frituurmanden en bakroosters met PFAS-vrije siliconen antiaanbaklaag",
+            "2500 watt",
+            "Temperatuur instelbaar van 80 tot 200 °C",
+            "Timer van 1 tot 60 minuten",
+            "10 automatische programma’s",
+            "Digitaal bedieningspaneel met aanraaktoetsen en draaiknop",
+            "Synchronisatie van de eindtijd en gelijke instellingen voor beide kookzones",
+            "Twee uitneembare frituurmanden en bakroosters, vaatwasserbestendig",
+            "Afmetingen (b × d × h): 28,3 × 42,8 × 40 cm",
+        ],
+        "comparison": {
+            "capacity": "3,5 + 6,5 L (10 L)",
+            "container": "Staal met PFAS-vrije siliconen antiaanbaklaag",
+            "crisp_plate": "Staal met PFAS-vrije siliconen antiaanbaklaag",
+            "power_w": 2500,
+            "temperature_range": "80–200 °C",
+            "program_count": 10,
+            "zone_functions": "Synchronisatie eindtijd en gelijke instellingen",
+            "dishwasher_safe_parts": [
+                "Frituurmanden",
+                "Bakroosters",
+            ],
+        },
+        "image": "airfryer-domo-do549fr-dual-10l.webp",
+        "image_path": "images/products/airfryers",
+        "description": (
+            "Dubbele airfryer met twee verticaal geplaatste frituurmanden "
+            "van verschillende inhoud. De stalen frituurmanden en "
+            "bakroosters hebben een siliconen antiaanbaklaag."
+        ),
+        "pros": [
+            "Smal verticaal ontwerp van 28,3 cm breed bij een totale inhoud van 10 liter",
+            "Verschillende mandformaten voor ongelijke portiegroottes",
+            "Frituurmanden en bakroosters afzonderlijk verkrijgbaar als reserveonderdeel",
+            "Frituurmanden en bakroosters vaatwasserbestendig",
+        ],
+        "cons": [
+            "Beide kookzones pauzeren wanneer één frituurmand wordt uitgenomen",
+            "Relatief diepe behuizing van 42,8 cm",
+        ],
+        "rating": 4.0,
+        "rating_count": None,
+        "rating_source": "editorial",
+        "price": 149.00,
+        "price_last_checked": "2026-12-17",
+        "currency": "EUR",
+        "availability": "InStock",
+        "affiliate_url": "https://partner.bol.com/click/click?p=2&t=url&s=1454330&f=TXL&url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fdomo-airfryer-do549fr%2F9300000259940397%2F&name=Domo%20Airfryer%20DO549FR",
+        "retailer_url": (
+            "https://www.artandcraft.com/nl-nl/"
+            "domo-airfryer-do549fr-645802.html"
+        ),
+        "official_url": (
+            "https://www.domo-elektro.be/nl/"
+            "do549fr-domo-airfryer-double-fry-zone-verticaal-3-5-6-5-l-2500-w"
+        ),
+        "availability_label": "",
+        "price_range": "€€",
+        "verdict": (
+            "Een passende keuze voor wie twee gerechten tegelijk wil bereiden "
+            "en beperkte aanrechtbreedte heeft. De afzonderlijk verkrijgbare "
+            "frituurmanden en bakroosters bieden een praktisch voordeel bij "
+            "slijtage, maar bij het uitnemen van één mand pauzeert ook de andere kookzone."
         ),
         "award": None,
     },

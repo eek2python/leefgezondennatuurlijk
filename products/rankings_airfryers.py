@@ -11,10 +11,13 @@ RANKINGS = {
     "xl": [
         "cosori_iconic_single_6_2l",
         "russell_hobbs_satisfry_27630_56_8_3l",
+        "domo_do551fr_duogrill_8l",
     ],
     "dual": [
+        "cosori_iconic_dual_8_6l",
         "ninja_dz400eu_9_5l",
         "russell_hobbs_satisfry_dual_27680_56_9l",
         "ninja_crispi_dualzone_7_6l",
+        "domo_do549fr_dual_10l",
     ],
 }

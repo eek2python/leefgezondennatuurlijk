@@ -2828,5 +2828,26 @@
     "category": "airfryers",
     "product_key": "7airfryer-cosori-iconic-single-6-2l",
     "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-cosori-iconic-dual-8-6l.webp",
+    "slug": "airfryer-cosori-iconic-dual-8-6l",
+    "category": "airfryers",
+    "product_key": "airfryer-cosori-iconic-dual-8-6l",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-domo-do549fr-dual-10l.jpg",
+    "slug": "airfryer-domo-do549fr-dual-10l",
+    "category": "airfryers",
+    "product_key": "airfryer-domo-do549fr-dual-10l",
+    "enabled": true
+  },
+  {
+    "source": "airfryers/airfryer-domo-do551fr-duogrill-8l.jpg",
+    "slug": "airfryer-domo-do551fr-duogrill-8l",
+    "category": "airfryers",
+    "product_key": "airfryer-domo-do551fr-duogrill-8l",
+    "enabled": true
   }
 ]
